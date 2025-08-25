@@ -1,115 +1,180 @@
-// Theme 2: Colorful Color Configurations
-export interface ColorfulThemeColors {
+// Theme 2: Thai Luxury Color Configurations
+export interface ThaiLuxuryThemeColors {
   name: string;
+  primary: string;
+  secondary: string;
+  background: string;
   primaryGradient: string;
   secondaryGradient: string;
-  accentGradient: string;
-  background: string;
+  goldAccent: string;
   text: {
     primary: string;
     secondary: string;
+    light: string;
+    gold: string;
+    accent: string;
   };
   button: {
-    bg: string;
-    hover: string;
-    text: string;
+    primary: {
+      bg: string;
+      text: string;
+      hover: string;
+      border: string;
+    };
+    secondary: {
+      bg: string;
+      text: string;
+      hover: string;
+      border: string;
+    };
   };
+  card: {
+    bg: string;
+    border: string;
+    shadow: string;
+  };
+  ornament: string;
+  pattern: string;
   menuGradients: string[];
 }
 
-export const colorfulThemeColors: ColorfulThemeColors[] = [
+export const thaiLuxuryThemeColors: ThaiLuxuryThemeColors[] = [
   {
-    name: "Rainbow Burst",
-    primaryGradient: "from-yellow-400 via-pink-500 to-purple-600",
-    secondaryGradient: "from-pink-400 via-purple-500 to-blue-500",
-    accentGradient: "from-green-400 to-blue-500",
-    background: "from-pink-400 via-purple-500 to-blue-500",
+    name: "Golden Black",
+    primary: "#D4AF37", // gold
+    secondary: "#000000", // black
+    background: "from-black via-gray-900 to-gray-800",
+    primaryGradient: "from-yellow-500 via-amber-500 to-yellow-600",
+    secondaryGradient: "from-gray-900 via-black to-gray-800",
+    goldAccent: "from-yellow-400 to-amber-500",
     text: {
-      primary: "white",
-      secondary: "white"
+      primary: "text-yellow-100",
+      secondary: "text-amber-200",
+      light: "text-white",
+      gold: "text-yellow-400",
+      accent: "text-yellow-300",
     },
     button: {
-      bg: "white",
-      hover: "yellow-300",
-      text: "purple-600"
+      primary: {
+        bg: "bg-gradient-to-r from-yellow-500 to-amber-600",
+        text: "text-black",
+        hover: "hover:from-yellow-400 hover:to-amber-500",
+        border: "border-yellow-500",
+      },
+      secondary: {
+        bg: "bg-transparent",
+        text: "text-yellow-400",
+        hover: "hover:bg-yellow-400/10",
+        border: "border-yellow-400",
+      },
     },
+    card: {
+      bg: "bg-black/80",
+      border: "border-2 border-yellow-400",
+      shadow: "shadow-2xl",
+    },
+    ornament: "text-yellow-400",
+    pattern: "bg-gradient-to-r from-yellow-400/20 to-amber-500/20",
     menuGradients: [
-      "from-pink-500 to-rose-500",
-      "from-purple-500 to-indigo-500",
-      "from-blue-500 to-cyan-500",
-      "from-green-500 to-emerald-500",
-      "from-yellow-500 to-orange-500"
-    ]
+      "from-gray-800 to-gray-700",
+      "from-amber-700 to-amber-600",
+      "from-yellow-600 to-yellow-500",
+      "from-yellow-700 to-yellow-600",
+      "from-gray-700 to-amber-700",
+      "from-amber-600 to-yellow-500",
+    ],
+  },
+
+  {
+    name: "Emerald Gold",
+    primary: "#064E3B", // emerald
+    secondary: "#FFD700", // gold
+    background: "from-emerald-950 via-emerald-900 to-green-900",
+    primaryGradient: "from-emerald-800 via-emerald-700 to-emerald-600",
+    secondaryGradient: "from-yellow-500 via-amber-500 to-yellow-600",
+    goldAccent: "from-yellow-400 to-yellow-500",
+    text: {
+      primary: "text-emerald-100",
+      secondary: "text-emerald-200",
+      light: "text-white",
+      gold: "text-yellow-400",
+      accent: "text-emerald-300",
+    },
+    button: {
+      primary: {
+        bg: "bg-gradient-to-r from-yellow-500 to-yellow-600",
+        text: "text-emerald-900",
+        hover: "hover:from-yellow-400 hover:to-yellow-500",
+        border: "border-yellow-500",
+      },
+      secondary: {
+        bg: "bg-transparent",
+        text: "text-yellow-400",
+        hover: "hover:bg-yellow-400/10",
+        border: "border-yellow-400",
+      },
+    },
+    card: {
+      bg: "bg-emerald-900/80",
+      border: "border-2 border-yellow-400",
+      shadow: "shadow-2xl",
+    },
+    ornament: "text-yellow-400",
+    pattern: "bg-gradient-to-r from-emerald-400/20 to-yellow-400/20",
+    menuGradients: [
+      "from-emerald-800 to-emerald-700",
+      "from-yellow-600 to-yellow-500",
+      "from-green-800 to-green-700",
+      "from-amber-600 to-amber-500",
+      "from-emerald-700 to-yellow-600",
+      "from-yellow-500 to-emerald-600",
+    ],
   },
   {
-    name: "Sunset Vibes",
-    primaryGradient: "from-orange-400 via-red-500 to-pink-600",
-    secondaryGradient: "from-red-400 via-pink-500 to-purple-500",
-    accentGradient: "from-yellow-400 to-red-500",
-    background: "from-red-400 via-pink-500 to-purple-500",
+    name: "Royal Purple Gold",
+    primary: "#4B0082", // royal purple
+    secondary: "#FFD700", // gold
+    background: "from-purple-950 via-purple-900 to-indigo-900",
+    primaryGradient: "from-purple-800 via-purple-700 to-purple-600",
+    secondaryGradient: "from-yellow-500 via-amber-500 to-yellow-600",
+    goldAccent: "from-yellow-400 to-amber-500",
     text: {
-      primary: "white",
-      secondary: "white"
+      primary: "text-purple-100",
+      secondary: "text-purple-200",
+      light: "text-white",
+      gold: "text-yellow-400",
+      accent: "text-purple-300",
     },
     button: {
-      bg: "white",
-      hover: "orange-300",
-      text: "red-600"
+      primary: {
+        bg: "bg-gradient-to-r from-yellow-500 to-amber-600",
+        text: "text-purple-900",
+        hover: "hover:from-yellow-400 hover:to-amber-500",
+        border: "border-yellow-500",
+      },
+      secondary: {
+        bg: "bg-transparent",
+        text: "text-yellow-400",
+        hover: "hover:bg-yellow-400/10",
+        border: "border-yellow-400",
+      },
     },
+    card: {
+      bg: "bg-purple-900/80",
+      border: "border-2 border-yellow-400",
+      shadow: "shadow-2xl",
+    },
+    ornament: "text-yellow-400",
+    pattern: "bg-gradient-to-r from-purple-400/20 to-yellow-400/20",
     menuGradients: [
-      "from-red-500 to-pink-500",
-      "from-orange-500 to-red-500",
-      "from-yellow-500 to-orange-500",
-      "from-pink-500 to-purple-500",
-      "from-purple-500 to-pink-500"
-    ]
+      "from-purple-800 to-purple-700",
+      "from-yellow-600 to-yellow-500",
+      "from-indigo-800 to-indigo-700",
+      "from-amber-600 to-amber-500",
+      "from-purple-700 to-yellow-600",
+      "from-yellow-500 to-purple-600",
+    ],
   },
-  {
-    name: "Ocean Waves",
-    primaryGradient: "from-cyan-400 via-blue-500 to-indigo-600",
-    secondaryGradient: "from-blue-400 via-cyan-500 to-teal-500",
-    accentGradient: "from-teal-400 to-blue-500",
-    background: "from-blue-400 via-cyan-500 to-teal-500",
-    text: {
-      primary: "white",
-      secondary: "white"
-    },
-    button: {
-      bg: "white",
-      hover: "cyan-300",
-      text: "blue-600"
-    },
-    menuGradients: [
-      "from-blue-500 to-cyan-500",
-      "from-cyan-500 to-teal-500",
-      "from-teal-500 to-blue-500",
-      "from-indigo-500 to-blue-500",
-      "from-blue-500 to-indigo-500"
-    ]
-  },
-  {
-    name: "Forest Magic",
-    primaryGradient: "from-green-400 via-emerald-500 to-teal-600",
-    secondaryGradient: "from-emerald-400 via-green-500 to-lime-500",
-    accentGradient: "from-lime-400 to-green-500",
-    background: "from-emerald-400 via-green-500 to-lime-500",
-    text: {
-      primary: "white",
-      secondary: "white"
-    },
-    button: {
-      bg: "white",
-      hover: "green-300",
-      text: "emerald-600"
-    },
-    menuGradients: [
-      "from-green-500 to-emerald-500",
-      "from-emerald-500 to-teal-500",
-      "from-lime-500 to-green-500",
-      "from-teal-500 to-cyan-500",
-      "from-green-500 to-lime-500"
-    ]
-  }
 ];
 
-export default colorfulThemeColors;
+export default thaiLuxuryThemeColors;

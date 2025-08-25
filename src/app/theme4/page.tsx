@@ -13,9 +13,9 @@ const businessData = {
   description:
     "Discover the magic of tropical paradise with our unforgettable tours and activities. From pristine beaches to lush rainforests, we'll take you on adventures that create memories for a lifetime.",
   website: "https://paradiseadventures.com",
-  address: "123 Tropical Bay, Paradise Island",
+  address: "456 หาดป่าตอง ตำบลป่าตอง อำเภอกะทู้ จังหวัดภูเก็ต",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.123456789!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.8394141533!2d98.29399831482!3d7.896681990356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x305025c1b1b1b1b1%3A0x3b3b3b3b3b3b3b3b!2sPatong%20Beach%2C%20Phuket%2C%20Thailand!5e0!3m2!1sen!2sus!4v1234567890123",
 };
 
 const activityItems = [

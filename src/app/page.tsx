@@ -10,12 +10,12 @@ export default function Home() {
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-6xl font-bold bg-gradient-to-r from-slate-800 to-slate-600 bg-clip-text text-transparent mb-4">
-            Theme Demo
+            ตัวอย่างธีม
           </h1>
           <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
-            Explore three different design themes for small community
-            businesses. Each theme showcases a unique style and approach to
-            presenting business information.
+            สำรวจธีมการออกแบบ 6 แบบที่แตกต่างกันสำหรับธุรกิจหลากหลายประเภท
+            แต่ละธีมแสดงให้เห็นถึงสไตล์และแนวทางที่เป็นเอกลักษณ์ในการนำเสนอข้อมูลธุรกิจ
+            ตั้งแต่แบบมินิมอลไปจนถึงการออกแบบวัฒนธรรมหรูหรา
           </p>
         </div>
 
@@ -32,11 +32,11 @@ export default function Home() {
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 1: Minimalist
+                  ธีม 1: มินิมอล
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Clean white and black design with teal accents. Perfect for
-                  modern, sophisticated businesses.
+                  การออกแบบสีขาวและดำที่สะอาดตาพร้อมสีเขียวอมฟ้า
+                  เหมาะสำหรับธุรกิจที่ทันสมัยและมีความซับซ้อน
                 </p>
               </div>
             </CardHeader>
@@ -45,41 +45,41 @@ export default function Home() {
                 <Button
                   className="w-full bg-slate-800 text-white hover:bg-slate-700"
                   size="lg">
-                  View Minimalist Theme
+                  ดูธีมมินิมอล
                 </Button>
               </Link>
             </CardBody>
           </Card>
 
-          {/* Theme 2 - Colorful */}
+          {/* Theme 2 - Thai Luxury */}
           <Card className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader className="pb-2">
               <div className="w-full">
-                <div className="h-32 bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500 rounded-lg mb-4 flex items-center justify-center">
+                <div className="h-32 bg-gradient-to-br from-black via-gray-900 to-gray-800 rounded-lg mb-4 flex items-center justify-center">
                   <div className="text-center">
-                    <div className="w-8 h-8 bg-white rounded-full mx-auto mb-2 flex items-center justify-center">
-                      <div className="w-4 h-4 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full"></div>
+                    <div className="w-8 h-8 bg-gradient-to-r from-yellow-400 to-amber-500 rounded-full mx-auto mb-2 flex items-center justify-center">
+                      <span className="text-black text-lg">🌸</span>
                     </div>
-                    <div className="text-xs text-white font-medium">
-                      Vibrant & Fun
+                    <div className="text-xs text-yellow-400 font-medium">
+                      ไทย & หรูหรา
                     </div>
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 2: Colorful
+                  ธีม 2: ไทยหรูหรา
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Bright gradients and playful colors. Ideal for creative
-                  businesses and cafes.
+                  การออกแบบวัฒนธรรมไทยที่เข้มข้นพร้อมสีทองเป็นจุดเด่น
+                  เหมาะสำหรับร้านอาหารหรูหราและประสบการณ์ทางวัฒนธรรม
                 </p>
               </div>
             </CardHeader>
             <CardBody className="pt-2">
               <Link href="/theme2" className="w-full">
                 <Button
-                  className="w-full bg-gradient-to-r from-pink-500 to-purple-600 text-white hover:from-pink-600 hover:to-purple-700"
+                  className="w-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black hover:from-yellow-400 hover:to-amber-500"
                   size="lg">
-                  View Colorful Theme
+                  ดูธีมไทยหรูหรา
                 </Button>
               </Link>
             </CardBody>
@@ -98,11 +98,11 @@ export default function Home() {
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 3: Professional
+                  ธีม 3: มืออาชีพ
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Navy and gray corporate design. Perfect for professional
-                  services and consulting.
+                  การออกแบบองค์กรสีน้ำเงินเข้มและเทา
+                  เหมาะสำหรับบริการมืออาชีพและที่ปรึกษา
                 </p>
               </div>
             </CardHeader>
@@ -111,7 +111,7 @@ export default function Home() {
                 <Button
                   className="w-full bg-slate-700 text-white hover:bg-slate-600"
                   size="lg">
-                  View Professional Theme
+                  ดูธีมมืออาชีพ
                 </Button>
               </Link>
             </CardBody>
@@ -127,16 +127,16 @@ export default function Home() {
                       <span className="text-cyan-600 text-lg">🏝️</span>
                     </div>
                     <div className="text-xs text-white font-medium">
-                      Tropical & Fun
+                      เขตร้อน & สนุก
                     </div>
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 4: Tropical
+                  ธีม 4: เขตร้อน
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Vibrant tropical design perfect for tours, activities, and
-                  beach businesses.
+                  การออกแบบเขตร้อนที่มีชีวิตชีวา เหมาะสำหรับทัวร์ กิจกรรม
+                  และธุรกิจริมชายหาด
                 </p>
               </div>
             </CardHeader>
@@ -145,7 +145,7 @@ export default function Home() {
                 <Button
                   className="w-full bg-gradient-to-r from-cyan-500 to-teal-600 text-white hover:from-cyan-600 hover:to-teal-700"
                   size="lg">
-                  View Tropical Theme
+                  ดูธีมเขตร้อน
                 </Button>
               </Link>
             </CardBody>
@@ -162,16 +162,15 @@ export default function Home() {
                       <span className="text-white text-lg">✨</span>
                     </div>
                     <div className="text-xs text-white font-medium">
-                      Glass & Elegant
+                      แก้ว & หรูหรา
                     </div>
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 5: Elegant Glass
+                  ธีม 5: แก้วหรูหรา
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Sophisticated glass design with blur effects and luxury
-                  aesthetics.
+                  การออกแบบแก้วที่ซับซ้อนพร้อมเอฟเฟกต์เบลอและความสวยงามหรูหรา
                 </p>
               </div>
             </CardHeader>
@@ -180,7 +179,7 @@ export default function Home() {
                 <Button
                   className="w-full bg-gradient-to-r from-slate-700 to-slate-800 text-white hover:from-slate-600 hover:to-slate-700"
                   size="lg">
-                  View Elegant Theme
+                  ดูธีมหรูหรา
                 </Button>
               </Link>
             </CardBody>
@@ -196,16 +195,16 @@ export default function Home() {
                       <span className="text-black text-lg font-bold">⚖️</span>
                     </div>
                     <div className="text-xs text-white font-medium">
-                      Formal & Distinguished
+                      เป็นทางการ & มีเกียรติ
                     </div>
                   </div>
                 </div>
                 <h3 className="text-xl font-semibold text-slate-800">
-                  Theme 6: Formal
+                  ธีม 6: เป็นทางการ
                 </h3>
                 <p className="text-sm text-slate-600 mt-2">
-                  Distinguished formal design perfect for legal firms,
-                  consulting, and executive services.
+                  การออกแบบเป็นทางการที่มีเกียรติ เหมาะสำหรับบริษัทกฎหมาย
+                  ที่ปรึกษา และบริการผู้บริหาร
                 </p>
               </div>
             </CardHeader>
@@ -214,7 +213,7 @@ export default function Home() {
                 <Button
                   className="w-full bg-black text-white hover:bg-gray-800"
                   size="lg">
-                  View Formal Theme
+                  ดูธีมเป็นทางการ
                 </Button>
               </Link>
             </CardBody>
@@ -268,6 +267,111 @@ export default function Home() {
         {/* Footer */}
         <div className="text-center text-slate-500 text-sm">
           <p>Built with Next.js, TypeScript, Tailwind CSS, and Hero UI</p>
+        </div>
+
+        {/* Manual Section */}
+        <div className="mt-16 max-w-4xl mx-auto">
+          <Card className="p-8">
+            <h2 className="text-3xl font-bold text-slate-800 mb-6 text-center">
+              คู่มือการใช้งาน
+            </h2>
+
+            <div className="space-y-8">
+              {/* How to view different themes */}
+              <div>
+                <h3 className="text-xl font-semibold text-slate-700 mb-3 flex items-center">
+                  <span className="bg-blue-100 text-blue-600 rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">
+                    1
+                  </span>
+                  วิธีดูธีมต่างๆ
+                </h3>
+                <p className="text-slate-600 leading-relaxed">
+                  คลิกที่ปุ่ม "ดูธีม..." ในการ์ดธีมที่ต้องการ
+                  เพื่อเข้าสู่หน้าตัวอย่างของธีมนั้นๆ
+                  แต่ละธีมจะแสดงตัวอย่างธุรกิจที่แตกต่างกันพร้อมสีสันและการออกแบบที่เป็นเอกลักษณ์
+                </p>
+              </div>
+
+              {/* How to change colors */}
+              <div>
+                <h3 className="text-xl font-semibold text-slate-700 mb-3 flex items-center">
+                  <span className="bg-green-100 text-green-600 rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">
+                    2
+                  </span>
+                  วิธีเปลี่ยนสีธีม
+                </h3>
+                <p className="text-slate-600 leading-relaxed mb-3">
+                  ในแต่ละหน้าธีม คุณจะพบปุ่มเปลี่ยนสีที่มุมล่างขวาของหน้าจอ:
+                </p>
+                <ul className="list-disc list-inside text-slate-600 space-y-2 ml-4">
+                  <li>คลิกที่ปุ่มกลมสีต่างๆ เพื่อเปลี่ยนชุดสีของธีม</li>
+                  <li>แต่ละธีมมีตัวเลือกสี 3-4 แบบให้เลือก</li>
+                  <li>สีจะเปลี่ยนแปลงทันทีทั่วทั้งหน้าเว็บ</li>
+                  <li>ลองคลิกสีต่างๆ เพื่อดูความแตกต่าง</li>
+                </ul>
+              </div>
+
+              {/* How to inspect in mobile mode */}
+              <div>
+                <h3 className="text-xl font-semibold text-slate-700 mb-3 flex items-center">
+                  <span className="bg-purple-100 text-purple-600 rounded-full w-8 h-8 flex items-center justify-center text-sm font-bold mr-3">
+                    3
+                  </span>
+                  วิธีดูในโหมดมือถือ
+                </h3>
+                <p className="text-slate-600 leading-relaxed mb-3">
+                  เพื่อดูว่าเว็บไซต์จะแสดงผลอย่างไรในมือถือ:
+                </p>
+
+                <div className="bg-gray-50 p-4 rounded-lg mb-4">
+                  <h4 className="font-semibold text-slate-700 mb-2">
+                    สำหรับ Google Chrome:
+                  </h4>
+                  <ol className="list-decimal list-inside text-slate-600 space-y-1 ml-2">
+                    <li>กดปุ่ม F12 หรือคลิกขวาแล้วเลือก "ตรวจสอบ" (Inspect)</li>
+                    <li>
+                      คลิกไอคอนมือถือ 📱 ที่แถบเครื่องมือ หรือกด Ctrl+Shift+M
+                    </li>
+                    <li>เลือกขนาดหน้าจอมือถือจากเมนู dropdown</li>
+                    <li>หน้าเว็บจะแสดงผลในโหมดมือถือ</li>
+                  </ol>
+                </div>
+
+                <div className="bg-gray-50 p-4 rounded-lg">
+                  <h4 className="font-semibold text-slate-700 mb-2">
+                    สำหรับ Microsoft Edge:
+                  </h4>
+                  <ol className="list-decimal list-inside text-slate-600 space-y-1 ml-2">
+                    <li>กดปุ่ม F12 หรือคลิกขวาแล้วเลือก "ตรวจสอบ" (Inspect)</li>
+                    <li>คลิกไอคอน "Toggle device emulation" 📱</li>
+                    <li>เลือกอุปกรณ์มือถือที่ต้องการจากรายการ</li>
+                    <li>หน้าเว็บจะปรับให้เหมาะกับหน้าจอมือถือ</li>
+                  </ol>
+                </div>
+              </div>
+
+              {/* Additional tips */}
+              <div className="bg-blue-50 p-6 rounded-lg">
+                <h3 className="text-lg font-semibold text-blue-800 mb-3">
+                  💡 เทิปเพิ่มเติม
+                </h3>
+                <ul className="list-disc list-inside text-blue-700 space-y-2">
+                  <li>ลองเปลี่ยนสีในโหมดมือถือเพื่อดูความแตกต่าง</li>
+                  <li>
+                    แต่ละธีมออกแบบมาให้ responsive
+                    ทำงานได้ดีทั้งในคอมพิวเตอร์และมือถือ
+                  </li>
+                  <li>
+                    สามารถใช้ธีมเหล่านี้เป็นแรงบันดาลใจสำหรับเว็บไซต์ของคุณเอง
+                  </li>
+                  <li>
+                    หากต้องการดูรายละเอียดโค้ด สามารถตรวจสอบ source code ได้ผ่าน
+                    Developer Tools
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </Card>
         </div>
       </div>
     </div>

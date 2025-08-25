@@ -13,9 +13,9 @@ const businessData = {
   description:
     "A minimalist coffee experience focused on quality beans and serene atmosphere. We believe in simplicity, sustainability, and exceptional coffee.",
   website: "https://zencoffeehouse.com",
-  address: "123 Peaceful Street, Downtown",
+  address: "123 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.123456789!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.5394141533!2d100.55999831482!3d13.746681990356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29eccc7e1c9c3%3A0x3b5c1b1b1b1b1b1b!2sBangkok%2C%20Thailand!5e0!3m2!1sen!2sus!4v1234567890123",
 };
 
 const menuItems = [
@@ -272,13 +272,16 @@ export default function Theme1() {
 
           <Card className={`border ${getBorderClass()} shadow-sm`}>
             <CardBody className="p-0">
-              <div
-                className={`w-full h-80 ${getBackgroundClass()} flex items-center justify-center border ${getBorderClass()}`}>
-                <div className={`text-center ${getTextSecondaryClass()}`}>
-                  <div className="text-4xl mb-2">📍</div>
-                  <p>Interactive Map</p>
-                  <p className="text-sm">{businessData.address}</p>
-                </div>
+              <div className="w-full h-80 overflow-hidden">
+                <iframe
+                  src={businessData.mapEmbedUrl}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Business Location"></iframe>
               </div>
             </CardBody>
           </Card>

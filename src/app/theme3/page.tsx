@@ -13,9 +13,9 @@ const businessData = {
   description:
     "Premier consulting firm specializing in strategic business solutions, financial advisory, and corporate restructuring. We deliver excellence through expertise, integrity, and innovative thinking.",
   website: "https://sterlingassociates.com",
-  address: "789 Executive Plaza, Financial District",
+  address: "789 ถนนสาทร แขวงยานนาวา เขตสาทร กรุงเทพมหานคร",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.123456789!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.8394141533!2d100.52399831482!3d13.706681990356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29e8c1b1b1b1b%3A0x2b2b2b2b2b2b2b2b!2sSathorn%20Road%2C%20Bangkok%2C%20Thailand!5e0!3m2!1sen!2sus!4v1234567890123",
 };
 
 const serviceItems = [
@@ -307,22 +307,17 @@ export default function Theme3() {
           </div>
 
           <Card className="bg-white shadow-lg border-0" radius="none">
-            <CardBody className="p-8">
-              <div
-                className={`w-full h-96 ${getBackgroundClass()} flex items-center justify-center border ${getBorderClass()}`}>
-                <div className={`text-center ${getTextSecondaryClass()}`}>
-                  <div className={`text-5xl mb-4 ${getTextPrimaryClass()}`}>
-                    📍
-                  </div>
-                  <p
-                    className={`text-xl font-semibold ${getTextPrimaryClass()} mb-2`}>
-                    Professional Office Location
-                  </p>
-                  <p className="text-lg">{businessData.address}</p>
-                  <p className={`text-sm mt-3 ${getTextSecondaryClass()}`}>
-                    Convenient downtown location with parking available
-                  </p>
-                </div>
+            <CardBody className="p-0">
+              <div className="w-full h-96 overflow-hidden">
+                <iframe
+                  src={businessData.mapEmbedUrl}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Business Location"></iframe>
               </div>
             </CardBody>
           </Card>

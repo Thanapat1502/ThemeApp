@@ -82,40 +82,44 @@ src/
 - 6-item menu grid
 - Professional business image (coffee house interior)
 
-### Theme 2: Colorful
+### Theme 2: Thai Luxury
 
-**Business Type:** Rainbow Bites Café  
-**Target Audience:** Creative businesses, children's services, fun restaurants
+**Business Type:** Golden Lotus Thai Restaurant
+**Target Audience:** Thai restaurants, luxury dining, cultural establishments, spa and wellness centers
 
 **Design Philosophy:**
 
-- Vibrant, playful design
-- High contrast elements
-- Gradient backgrounds
-- Engaging animations and effects
+- Authentic Thai cultural aesthetics with modern luxury
+- Rich color palettes featuring golden accents as highlights
+- Traditional Thai elegance with contemporary functionality
+- Sophisticated dining and cultural experience design
 
 **Color Palette:**
 
-- **Primary Gradients:**
-  - Pink to Purple: `from-pink-400 via-purple-500 to-blue-500`
-  - Yellow to Pink: `from-yellow-400 via-pink-500 to-purple-600`
-- **Menu Card Gradients:**
-  - Pink: `from-pink-500 to-rose-500`
-  - Purple: `from-purple-500 to-indigo-500`
-  - Blue: `from-blue-500 to-cyan-500`
-  - Green: `from-green-500 to-emerald-500`
-  - Orange: `from-yellow-500 to-orange-500`
-- **Accent:** Yellow (`text-yellow-400` for stars)
-- **Text:** White with drop shadows
+- **Primary Color Pairs:**
+  - Golden Black: `#D4AF37` (gold) + `#000000` (black)
+  - Emerald Gold: `#064E3B` (emerald) + `#FFD700` (gold)
+  - Royal Purple Gold: `#4B0082` (royal purple) + `#FFD700` (gold)
+- **Golden Accent Gradients:**
+  - Primary Gold: `from-yellow-400 to-amber-500`
+  - Thai Gold: `from-yellow-400 to-yellow-500`
+- **Thai Experience Gradients:**
+  - Rich Red: `from-red-800 to-red-700`
+  - Royal Blue: `from-blue-800 to-blue-700`
+  - Emerald Green: `from-emerald-800 to-emerald-700`
+  - Royal Purple: `from-purple-800 to-purple-700`
+- **Accent:** Golden highlights (`text-yellow-400` for Thai ornaments)
+- **Text:** Theme-specific colors with golden accents
 
 **Key Features:**
 
-- Rounded corners (`rounded-2xl`, `radius="full"`)
-- Bold typography (`font-bold`)
-- Heavy shadows (`shadow-2xl`)
-- Transform effects (`hover:scale-105`)
-- 5-item menu grid
-- Vibrant café interior image
+- Sophisticated rounded corners (`rounded-lg`, `radius="lg"`)
+- Thai-inspired typography with golden accent highlights
+- Rich gradient backgrounds reflecting Thai luxury aesthetics
+- Golden ornamental elements and Thai cultural symbols
+- Smooth transform effects (`hover:scale-105`)
+- 6-item Thai luxury experiences grid
+- Authentic Thai restaurant interior imagery
 
 ### Theme 3: Professional
 
@@ -345,12 +349,11 @@ Each of the **6 themes** now supports **4 different color variations** that user
 3. **Forest Green** - Emerald tones with green accents
 4. **Warm Orange** - Warm orange and amber palette
 
-#### Theme 2 (Colorful) - Available Color Schemes:
+#### Theme 2 (Thai Luxury) - Available Color Schemes:
 
-1. **Rainbow Burst** (Default) - Pink, purple, blue gradients
-2. **Sunset Vibes** - Orange, red, pink gradients
-3. **Ocean Waves** - Cyan, blue, teal gradients
-4. **Forest Magic** - Green, emerald, lime gradients
+1. **Golden Black** (Default) - Rich gold (#D4AF37) with deep black (#000000)
+2. **Emerald Gold** - Deep emerald (#064E3B) with bright gold (#FFD700)
+3. **Royal Purple Gold** - Royal purple (#4B0082) with bright gold (#FFD700)
 
 #### Theme 3 (Professional) - Available Color Schemes:
 
@@ -466,14 +469,14 @@ Each theme includes:
 **6 Complete Themes Available:**
 
 1. **Theme 1: Minimalist** - Clean, sophisticated design for modern businesses
-2. **Theme 2: Colorful** - Vibrant, playful design for creative businesses
+2. **Theme 2: Thai Luxury** - Authentic Thai cultural design with golden accents for luxury dining
 3. **Theme 3: Professional** - Corporate, trustworthy design for professional services
 4. **Theme 4: Tropical** - Energetic, adventure-focused design for tours and activities
 5. **Theme 5: Elegant Glass** - Luxury, sophisticated design with glass morphism effects
 6. **Theme 6: Formal** - Distinguished, authoritative design for legal and executive services
 
 **Total Color Variations:** 24 unique color schemes (4 per theme)
-**Business Types Covered:** Cafes, Creative Studios, Corporate Services, Adventure Tours, Luxury Boutiques, Legal Firms
+**Business Types Covered:** Cafes, Thai Restaurants, Corporate Services, Adventure Tours, Luxury Boutiques, Legal Firms
 
 ---
 

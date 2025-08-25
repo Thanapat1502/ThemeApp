@@ -4,72 +4,87 @@ import { useState } from "react";
 import { Button, Card, CardBody, CardHeader } from "@heroui/react";
 import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
-import { colorfulThemeColors } from "../../configs/themes/theme2";
+import { thaiLuxuryThemeColors } from "../../configs/themes/theme2";
 
-// Mock data for the business
+// ข้อมูลจำลองสำหรับธุรกิจไทยหรูหรา
 const businessData = {
-  name: "Rainbow Bites Café",
+  name: "โกลเด้น โลตัส ไทย",
   rating: 5,
   description:
-    "Where flavor meets fun! Our vibrant café serves up colorful dishes, creative smoothie bowls, and Instagram-worthy treats that taste as amazing as they look.",
-  website: "https://rainbowbites.com",
-  address: "456 Colorful Avenue, Arts District",
+    "ดื่มด่ำกับความหรูหราแบบไทยแท้ ร้านอาหารหรูหราของเราผสมผสานศิลปะการทำอาหารไทยดั้งเดิมกับการต้อนรับแบบราชวงศ์ ตกแต่งด้วยทองคำและรสชาติเลิศรสที่จะพาคุณไปสู่หัวใจของวัฒนธรรมไทย",
+  website: "https://goldenlotusthai.com",
+  address: "888 ถนนสีลม แขวงสีลม เขตบางรัก กรุงเทพมหานคร",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.123456789!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.6394141533!2d100.53399831482!3d13.726681990356!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f2c1b1b1b1b%3A0x1b1b1b1b1b1b1b1b!2sSilom%20Road%2C%20Bangkok%2C%20Thailand!5e0!3m2!1sen!2sus!4v1234567890123",
 };
 
-const menuItems = [
+const thaiExperiences = [
   {
     id: 1,
-    title: "Rainbow Smoothie Bowl",
+    title: "อาหารไทยราชวงศ์",
     image:
-      "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?w=400&h=300&fit=crop",
-    url: "https://example.com/smoothie-bowl",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop",
+    url: "https://example.com/royal-cuisine",
   },
   {
     id: 2,
-    title: "Unicorn Frappé",
+    title: "ผัดไทยทองคำ",
     image:
-      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=300&fit=crop",
-    url: "https://example.com/unicorn-frappe",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop",
+    url: "https://example.com/pad-thai",
   },
   {
     id: 3,
-    title: "Colorful Macarons",
+    title: "สปานวดไทย",
     image:
-      "https://images.unsplash.com/photo-1558312657-b2dead03d494?w=400&h=300&fit=crop",
-    url: "https://example.com/macarons",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop",
+    url: "https://example.com/spa",
   },
   {
     id: 4,
-    title: "Galaxy Cake",
+    title: "การแสดงรำไทย",
     image:
-      "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop",
-    url: "https://example.com/galaxy-cake",
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop",
+    url: "https://example.com/dance",
   },
   {
     id: 5,
-    title: "Tropical Paradise",
+    title: "พิธีชงชาไทย",
     image:
-      "https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=300&fit=crop",
-    url: "https://example.com/tropical",
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=300&fit=crop",
+    url: "https://example.com/tea-ceremony",
+  },
+  {
+    id: 6,
+    title: "สวนบัว",
+    image:
+      "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop",
+    url: "https://example.com/lotus-garden",
   },
 ];
 
-// Star Rating Component
-const StarRating = ({ rating }: { rating: number }) => {
+// Star Rating Component with Gold Accent
+const StarRating = ({
+  rating,
+  accent = "yellow-400",
+}: {
+  rating: number;
+  accent?: string;
+}) => {
   return (
     <div className="flex items-center justify-center gap-1">
       {[...Array(5)].map((_, i) => (
         <span
           key={i}
-          className={`text-2xl ${
-            i < rating ? "text-yellow-400" : "text-gray-300"
-          }`}>
+          className={`text-3xl ${
+            i < rating ? `text-${accent}` : "text-amber-800/30"
+          } drop-shadow-lg`}>
           ★
         </span>
       ))}
-      <span className="ml-2 text-lg text-white font-bold">({rating}.0)</span>
+      <span className="ml-3 text-lg text-amber-100 font-bold drop-shadow">
+        ({rating}.0)
+      </span>
     </div>
   );
 };
@@ -77,109 +92,125 @@ const StarRating = ({ rating }: { rating: number }) => {
 export default function Theme2() {
   const [selectedColorIndex, setSelectedColorIndex] = useState(0);
 
-  // Create complete class names for Tailwind CSS
+  // Create complete class names for Tailwind CSS - Thai Luxury Theme
   const getBackgroundClass = () => {
     switch (selectedColorIndex) {
       case 0:
-        return "bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500";
+        return "bg-gradient-to-br from-black via-gray-900 to-gray-800";
       case 1:
-        return "bg-gradient-to-br from-red-400 via-pink-500 to-purple-500";
+        return "bg-gradient-to-br from-emerald-950 via-emerald-900 to-green-900";
       case 2:
-        return "bg-gradient-to-br from-blue-400 via-cyan-500 to-teal-500";
-      case 3:
-        return "bg-gradient-to-br from-emerald-400 via-green-500 to-lime-500";
+        return "bg-gradient-to-br from-purple-950 via-purple-900 to-indigo-900";
       default:
-        return "bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500";
+        return "bg-gradient-to-br from-black via-gray-900 to-gray-800";
     }
   };
 
   const getPrimaryGradientClass = () => {
     switch (selectedColorIndex) {
       case 0:
-        return "bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600";
+        return "bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600";
       case 1:
-        return "bg-gradient-to-r from-orange-400 via-red-500 to-pink-600";
+        return "bg-gradient-to-r from-emerald-800 via-emerald-700 to-emerald-600";
       case 2:
-        return "bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-600";
-      case 3:
-        return "bg-gradient-to-r from-green-400 via-emerald-500 to-teal-600";
+        return "bg-gradient-to-r from-purple-800 via-purple-700 to-purple-600";
       default:
-        return "bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600";
+        return "bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600";
     }
   };
 
-  const getAccentGradientClass = () => {
+  const getSecondaryGradientClass = () => {
     switch (selectedColorIndex) {
       case 0:
-        return "bg-gradient-to-r from-green-400 to-blue-500";
+        return "bg-gradient-to-r from-gray-900 via-black to-gray-800";
       case 1:
-        return "bg-gradient-to-r from-yellow-400 to-red-500";
+        return "bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600";
       case 2:
-        return "bg-gradient-to-r from-teal-400 to-blue-500";
-      case 3:
-        return "bg-gradient-to-r from-lime-400 to-green-500";
+        return "bg-gradient-to-r from-yellow-500 via-amber-500 to-yellow-600";
       default:
-        return "bg-gradient-to-r from-green-400 to-blue-500";
+        return "bg-gradient-to-r from-gray-900 via-black to-gray-800";
     }
   };
 
-  const getButtonClass = () => {
+  const getGoldAccentClass = () => {
     switch (selectedColorIndex) {
       case 0:
-        return "bg-white text-purple-600 hover:bg-yellow-300 hover:text-purple-700";
+        return "bg-gradient-to-r from-yellow-400 to-amber-500";
       case 1:
-        return "bg-white text-red-600 hover:bg-orange-300 hover:text-red-700";
+        return "bg-gradient-to-r from-yellow-400 to-yellow-500";
       case 2:
-        return "bg-white text-blue-600 hover:bg-cyan-300 hover:text-blue-700";
+        return "bg-gradient-to-r from-yellow-400 to-amber-500";
       case 3:
-        return "bg-white text-emerald-600 hover:bg-green-300 hover:text-emerald-700";
+        return "bg-gradient-to-r from-yellow-300 to-yellow-400";
       default:
-        return "bg-white text-purple-600 hover:bg-yellow-300 hover:text-purple-700";
+        return "bg-gradient-to-r from-yellow-400 to-amber-500";
     }
   };
 
-  const getMenuGradients = () => {
+  const getTextPrimaryClass = () => {
     switch (selectedColorIndex) {
       case 0:
-        return [
-          "from-pink-500 to-rose-500",
-          "from-purple-500 to-indigo-500",
-          "from-blue-500 to-cyan-500",
-          "from-green-500 to-emerald-500",
-          "from-yellow-500 to-orange-500",
-        ];
+        return "text-yellow-100";
       case 1:
-        return [
-          "from-red-500 to-pink-500",
-          "from-orange-500 to-red-500",
-          "from-yellow-500 to-orange-500",
-          "from-pink-500 to-purple-500",
-          "from-purple-500 to-pink-500",
-        ];
+        return "text-emerald-100";
       case 2:
-        return [
-          "from-blue-500 to-cyan-500",
-          "from-cyan-500 to-teal-500",
-          "from-teal-500 to-blue-500",
-          "from-indigo-500 to-blue-500",
-          "from-blue-500 to-indigo-500",
-        ];
-      case 3:
-        return [
-          "from-green-500 to-emerald-500",
-          "from-emerald-500 to-teal-500",
-          "from-lime-500 to-green-500",
-          "from-teal-500 to-cyan-500",
-          "from-green-500 to-lime-500",
-        ];
+        return "text-purple-100";
       default:
-        return [
-          "from-pink-500 to-rose-500",
-          "from-purple-500 to-indigo-500",
-          "from-blue-500 to-cyan-500",
-          "from-green-500 to-emerald-500",
-          "from-yellow-500 to-orange-500",
-        ];
+        return "text-yellow-100";
+    }
+  };
+
+  const getTextGoldClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-yellow-400";
+      case 1:
+        return "text-yellow-400";
+      case 2:
+        return "text-yellow-400";
+      case 3:
+        return "text-yellow-400";
+      default:
+        return "text-yellow-400";
+    }
+  };
+
+  const getPrimaryButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-gradient-to-r from-yellow-500 to-amber-600 text-black hover:from-yellow-400 hover:to-amber-500";
+      case 1:
+        return "bg-gradient-to-r from-yellow-500 to-yellow-600 text-emerald-900 hover:from-yellow-400 hover:to-yellow-500";
+      case 2:
+        return "bg-gradient-to-r from-yellow-500 to-amber-600 text-purple-900 hover:from-yellow-400 hover:to-amber-500";
+      default:
+        return "bg-gradient-to-r from-yellow-500 to-amber-600 text-black hover:from-yellow-400 hover:to-amber-500";
+    }
+  };
+
+  const getSecondaryButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
+      case 1:
+        return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
+      case 2:
+        return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
+      default:
+        return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
+    }
+  };
+
+  const getCardClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-black/80 border-2 border-yellow-400";
+      case 1:
+        return "bg-emerald-900/80 border-2 border-yellow-400";
+      case 2:
+        return "bg-purple-900/80 border-2 border-yellow-400";
+      default:
+        return "bg-black/80 border-2 border-yellow-400";
     }
   };
 
@@ -205,38 +236,56 @@ export default function Theme2() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Business Image */}
                 <div className="order-1 lg:order-1">
-                  <div className="aspect-[4/3] lg:aspect-[3/2] overflow-hidden rounded-2xl">
+                  <div className="aspect-[4/3] lg:aspect-[3/2] overflow-hidden rounded-2xl border-2 border-yellow-400">
                     <img
-                      src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=600&fit=crop"
-                      alt="Rainbow Bites Café Interior"
+                      src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop"
+                      alt="Golden Lotus Thai Restaurant Interior"
                       className="w-full h-full object-cover"
                     />
                   </div>
                 </div>
 
                 {/* Business Info */}
-                <div className="order-2 lg:order-2 text-center lg:text-left space-y-6">
-                  <h1 className="text-4xl md:text-6xl font-bold text-white tracking-wide drop-shadow-lg">
-                    {businessData.name}
-                  </h1>
-
-                  <div className="flex justify-center lg:justify-start">
-                    <StarRating rating={businessData.rating} />
+                <div className="order-2 lg:order-2 text-center lg:text-left space-y-6 p-6 rounded-2xl border-2 border-yellow-400 bg-black/20">
+                  <div className="flex items-center gap-4 justify-center lg:justify-start">
+                    <div
+                      className={`w-2 h-16 ${getGoldAccentClass()} rounded-full`}></div>
+                    <h1
+                      className={`text-4xl md:text-6xl font-bold ${getTextPrimaryClass()} tracking-wide drop-shadow-lg`}>
+                      {businessData.name}
+                    </h1>
+                    <div
+                      className={`w-2 h-16 ${getGoldAccentClass()} rounded-full`}></div>
                   </div>
 
-                  <p className="text-white text-lg leading-relaxed font-medium drop-shadow">
+                  <div className="flex justify-center lg:justify-start">
+                    <StarRating
+                      rating={businessData.rating}
+                      accent={getTextGoldClass().replace("text-", "")}
+                    />
+                  </div>
+
+                  <p
+                    className={`${getTextPrimaryClass()} text-lg leading-relaxed font-medium drop-shadow`}>
                     {businessData.description}
                   </p>
 
-                  <div className="pt-4">
+                  <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                     <Button
                       as="a"
                       href={businessData.website}
                       target="_blank"
-                      className={`${getButtonClass()} px-10 py-4 text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300`}
-                      radius="full"
+                      className={`${getPrimaryButtonClass()} px-10 py-4 text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300`}
+                      radius="lg"
                       size="lg">
-                      🌈 Visit Our Website 🌈
+                      🌸 ลิ้มรสไทย 🌸
+                    </Button>
+                    <Button
+                      variant="bordered"
+                      className={`${getSecondaryButtonClass()} border-2 px-10 py-4 text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300`}
+                      radius="lg"
+                      size="lg">
+                      🏮 จองโต๊ะ
                     </Button>
                   </div>
                 </div>
@@ -249,26 +298,26 @@ export default function Theme2() {
         <section>
           <div className="text-center mb-8">
             <h2 className="text-4xl font-bold text-white mb-4 drop-shadow-lg">
-              📍 Find Us Here!
+              เยี่ยมชม โกลเด้น โลตัส ไทย
             </h2>
             <p className="text-white text-xl font-semibold drop-shadow">
               {businessData.address}
             </p>
           </div>
 
-          <Card className={`${getAccentGradientClass()} border-0 shadow-2xl`}>
-            <CardBody className="p-6">
-              <div className="w-full h-80 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border-4 border-white/30">
-                <div className="text-center text-white">
-                  <div className="text-6xl mb-4">🗺️</div>
-                  <p className="text-2xl font-bold mb-2">Interactive Map</p>
-                  <p className="text-lg font-semibold">
-                    {businessData.address}
-                  </p>
-                  <p className="text-sm mt-2 opacity-80">
-                    Come visit our colorful space!
-                  </p>
-                </div>
+          <Card
+            className={`${getSecondaryGradientClass()} border-2 border-yellow-400 shadow-2xl`}>
+            <CardBody className="p-0">
+              <div className="w-full h-80 overflow-hidden rounded-2xl">
+                <iframe
+                  src={businessData.mapEmbedUrl}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Business Location"></iframe>
               </div>
             </CardBody>
           </Card>
@@ -278,25 +327,21 @@ export default function Theme2() {
         <section>
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-white mb-4 drop-shadow-lg">
-              🎨 Our Colorful Menu
+              ประสบการณ์ไทยหรูหรา
             </h2>
             <p className="text-white text-xl font-semibold drop-shadow">
-              Taste the rainbow of flavors!
+              ค้นพบรสชาติไทยแท้พร้อมความหรูหราสีทอง!
             </p>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 lg:gap-8">
-            {menuItems.map((item, index) => {
-              const gradients = getMenuGradients();
-
+            {thaiExperiences.map((item) => {
               return (
                 <Card
                   key={item.id}
-                  className={`bg-gradient-to-br ${
-                    gradients[index % gradients.length]
-                  } border-0 shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300 group`}>
+                  className="bg-black/30 backdrop-blur-md shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300 group">
                   <CardBody className="p-0">
-                    <div className="aspect-square overflow-hidden rounded-t-2xl">
+                    <div className="aspect-square overflow-hidden ">
                       <img
                         src={item.image}
                         alt={item.title}
@@ -339,7 +384,7 @@ export default function Theme2() {
 
       {/* Color Picker */}
       <ColorPicker
-        colors={colorfulThemeColors}
+        colors={thaiLuxuryThemeColors}
         selectedIndex={selectedColorIndex}
         onColorChange={setSelectedColorIndex}
         position="bottom-right"
