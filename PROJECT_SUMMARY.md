@@ -34,8 +34,10 @@ src/
 │   │   └── page.tsx            # Professional theme page
 │   ├── theme4/
 │   │   └── page.tsx            # Tropical theme page
-│   └── theme5/
-│       └── page.tsx            # Elegant Glass theme page
+│   ├── theme5/
+│   │   └── page.tsx            # Elegant Glass theme page
+│   └── theme6/
+│       └── page.tsx            # Formal theme page
 ├── components/
 │   └── ColorPicker.tsx         # Reusable floating color picker component
 ├── configs/
@@ -44,7 +46,8 @@ src/
 │       ├── theme2.ts           # Colorful theme color configurations
 │       ├── theme3.ts           # Professional theme color configurations
 │       ├── theme4.ts           # Tropical theme color configurations
-│       └── theme5.ts           # Elegant Glass theme color configurations
+│       ├── theme5.ts           # Elegant Glass theme color configurations
+│       └── theme6.ts           # Formal theme color configurations
 ├── lib/                        # Utility functions
 └── store/                      # State management
 ```
@@ -200,6 +203,35 @@ src/
 - 6-item premium services grid
 - Sophisticated boutique business image
 
+### Theme 6: Formal
+
+**Business Type:** Sterling & Associates
+**Target Audience:** Legal firms, consulting companies, executive services, formal institutions
+
+**Design Philosophy:**
+
+- Distinguished, authoritative formal aesthetics
+- Clean, structured layouts with sharp edges
+- Professional typography and formal color schemes
+- Executive-level presentation and credibility
+
+**Color Palette:**
+
+- **Executive Black** (Default): Classic black with gold accents
+- **Navy Authority**: Deep navy with amber highlights
+- **Charcoal Prestige**: Gray tones with emerald accents
+- **Burgundy Elite**: Rich burgundy with yellow accents
+
+**Key Features:**
+
+- Sharp corners (`radius="none"`) for formal, authoritative feel
+- Bold, professional typography (`font-bold`, `font-semibold`)
+- Monochromatic color schemes with accent highlights
+- 2-column grid layout with no horizontal gaps
+- Executive-themed icons and formal language
+- 6-item professional services grid
+- Distinguished legal office business image
+
 ## 📱 Responsive Design
 
 ### Mobile-First Approach
@@ -289,7 +321,7 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 
 ### Dynamic Color System
 
-- ✅ **4 color variations per theme** (20 total color schemes)
+- ✅ **4 color variations per theme** (24 total color schemes)
 - ✅ **Real-time color switching** with floating color picker
 - ✅ **Structured color configurations** in separate TypeScript files
 - ✅ **Reusable ColorPicker component** with positioning options
@@ -302,7 +334,7 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 
 ### Overview
 
-Each of the **5 themes** now supports **4 different color variations** that users can switch between in real-time using a floating color picker component. This allows users to see how different color schemes affect the overall design and feel of each theme, providing **20 total unique combinations**.
+Each of the **6 themes** now supports **4 different color variations** that users can switch between in real-time using a floating color picker component. This allows users to see how different color schemes affect the overall design and feel of each theme, providing **24 total unique combinations**.
 
 ### Color Configuration Structure
 
@@ -340,6 +372,13 @@ Each of the **5 themes** now supports **4 different color variations** that user
 2. **Rose Gold Luxury** - Warm rose/gold sophisticated tones
 3. **Emerald Sophistication** - Rich emerald with luxury feel
 4. **Amethyst Dreams** - Purple luxury with premium aesthetics
+
+#### Theme 6 (Formal) - Available Color Schemes:
+
+1. **Executive Black** (Default) - Classic black with gold accents
+2. **Navy Authority** - Deep navy with amber highlights
+3. **Charcoal Prestige** - Gray tones with emerald accents
+4. **Burgundy Elite** - Rich burgundy with yellow accents
 
 ### ColorPicker Component Features
 
@@ -424,19 +463,20 @@ Each theme includes:
 
 ## 🎯 Theme Summary
 
-**5 Complete Themes Available:**
+**6 Complete Themes Available:**
 
 1. **Theme 1: Minimalist** - Clean, sophisticated design for modern businesses
 2. **Theme 2: Colorful** - Vibrant, playful design for creative businesses
 3. **Theme 3: Professional** - Corporate, trustworthy design for professional services
 4. **Theme 4: Tropical** - Energetic, adventure-focused design for tours and activities
 5. **Theme 5: Elegant Glass** - Luxury, sophisticated design with glass morphism effects
+6. **Theme 6: Formal** - Distinguished, authoritative design for legal and executive services
 
-**Total Color Variations:** 20 unique color schemes (4 per theme)
-**Business Types Covered:** Cafes, Creative Studios, Corporate Services, Adventure Tours, Luxury Boutiques
+**Total Color Variations:** 24 unique color schemes (4 per theme)
+**Business Types Covered:** Cafes, Creative Studios, Corporate Services, Adventure Tours, Luxury Boutiques, Legal Firms
 
 ---
 
 **Last Updated:** December 2024
-**Version:** 2.0.0
+**Version:** 3.0.0
 **Status:** Production Ready ✅

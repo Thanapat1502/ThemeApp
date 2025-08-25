@@ -267,7 +267,7 @@ export default function Theme4() {
         <section>
           <Card
             className={`${getPrimaryGradientClass()} border-0 shadow-2xl backdrop-blur-sm`}
-            radius="none">
+            radius="lg">
             <CardBody className="p-8">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Business Image */}
@@ -334,7 +334,7 @@ export default function Theme4() {
 
           <Card
             className={`${getSecondaryGradientClass()} border-0 shadow-2xl`}
-            radius="xl">
+            radius="lg">
             <CardBody className="p-6">
               <div className="w-full h-80 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border-4 border-white/30">
                 <div className="text-center text-white">
@@ -410,7 +410,7 @@ export default function Theme4() {
         <section>
           <Card
             className={`${getAccentGradientClass()} border-0 shadow-2xl`}
-            radius="xl">
+            radius="lg">
             <CardBody className="p-12 text-center">
               <h2 className="text-4xl font-bold text-white mb-6 drop-shadow-lg">
                 Ready for Paradise? 🌴

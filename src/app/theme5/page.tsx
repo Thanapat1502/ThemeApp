@@ -249,7 +249,7 @@ export default function Theme5() {
           <section>
             <Card
               className={`${getGlassClass()} backdrop-blur-xl border shadow-2xl`}
-              radius="xl">
+              radius="lg">
               <CardBody className="p-8">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                   {/* Business Image */}
@@ -319,7 +319,7 @@ export default function Theme5() {
 
             <Card
               className={`${getGlassClass()} backdrop-blur-xl border shadow-2xl`}
-              radius="xl">
+              radius="lg">
               <CardBody className="p-8">
                 <div
                   className={`w-full h-80 ${getGlassClass()} backdrop-blur-sm rounded-2xl flex items-center justify-center border`}>
@@ -358,7 +358,7 @@ export default function Theme5() {
                 <Card
                   key={item.id}
                   className={`${getGlassClass()} backdrop-blur-xl border shadow-2xl hover:shadow-3xl transition-all duration-300 group`}
-                  radius="xl">
+                  radius="lg">
                   <CardBody className="p-0">
                     <div className="aspect-square overflow-hidden">
                       <img
@@ -393,7 +393,7 @@ export default function Theme5() {
           <section>
             <Card
               className={`${getGlassClass()} backdrop-blur-xl border shadow-2xl`}
-              radius="xl">
+              radius="lg">
               <CardBody className="p-12 text-center">
                 <h2
                   className={`text-4xl font-light ${getTextPrimaryClass()} mb-6`}>

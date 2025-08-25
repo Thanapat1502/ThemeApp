@@ -43,11 +43,23 @@ export default function ColorPicker({
       // Colorful theme
       return `bg-gradient-to-r ${colorConfig.primaryGradient}`;
     } else if (colorConfig.accent) {
-      // Minimalist or Professional theme
-      return `bg-${colorConfig.accent}`;
+      // Minimalist, Professional, or Formal theme
+      if (colorConfig.accent.includes("-")) {
+        // Theme 6 format: "yellow-500"
+        return `bg-${colorConfig.accent}`;
+      } else {
+        // Other themes format: "teal"
+        return `bg-${colorConfig.accent}`;
+      }
     } else if (colorConfig.primary) {
       // Fallback to primary color
-      return `bg-${colorConfig.primary}`;
+      if (colorConfig.primary.startsWith("bg-")) {
+        // Theme 6 format: "bg-black"
+        return colorConfig.primary;
+      } else {
+        // Other format
+        return `bg-${colorConfig.primary}`;
+      }
     }
     return "bg-gray-500";
   };
@@ -56,7 +68,13 @@ export default function ColorPicker({
     // Simplified preview for the floating button - use solid colors for better visibility
     if (colorConfig.accent) {
       // Use accent color for better visibility
-      return `bg-${colorConfig.accent}`;
+      if (colorConfig.accent.includes("-")) {
+        // Theme 6 format: "yellow-500"
+        return `bg-${colorConfig.accent}`;
+      } else {
+        // Other themes format: "teal"
+        return `bg-${colorConfig.accent}`;
+      }
     } else if (colorConfig.primaryGradient) {
       // For gradients, extract a solid color or use a representative color
       if (colorConfig.primaryGradient.includes("pink")) return "bg-pink-500";
@@ -66,7 +84,13 @@ export default function ColorPicker({
         return "bg-orange-500";
       return "bg-purple-500"; // Default for gradients
     } else if (colorConfig.primary) {
-      return `bg-${colorConfig.primary}`;
+      if (colorConfig.primary.startsWith("bg-")) {
+        // Theme 6 format: "bg-black"
+        return colorConfig.primary;
+      } else {
+        // Other format
+        return `bg-${colorConfig.primary}`;
+      }
     }
     return "bg-gray-500";
   };
@@ -76,14 +100,14 @@ export default function ColorPicker({
       {/* Color Panel */}
       {isOpen && (
         <Card
-          className={`absolute ${panelPositions[position]} mb-2 shadow-2xl border-0`}
+          className={`absolute ${panelPositions[position]} mb-2 shadow-2xl border-0 w-64`}
           radius="lg">
-          <CardBody className="p-4">
-            <div className="space-y-3">
-              <h3 className="text-sm font-semibold text-gray-700 mb-3">
+          <CardBody className="p-5">
+            <div className="space-y-4">
+              <h3 className="text-sm font-semibold text-gray-700 text-center">
                 Choose Color Scheme
               </h3>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="space-y-2">
                 {colors.map((color, index) => (
                   <button
                     key={index}
@@ -92,29 +116,37 @@ export default function ColorPicker({
                       setIsOpen(false);
                     }}
                     className={`
-                      relative p-3 rounded-lg border-2 transition-all duration-200
+                      relative w-full p-3 rounded-lg border-2 transition-all duration-200
+                      flex items-center gap-3 hover:shadow-md
                       ${
                         selectedIndex === index
-                          ? "border-gray-800 shadow-md"
-                          : "border-gray-200 hover:border-gray-400"
+                          ? "border-blue-500 bg-blue-50 shadow-md"
+                          : "border-gray-200 hover:border-gray-400 hover:bg-gray-50"
                       }
                     `}>
                     {/* Color Preview */}
                     <div
                       className={`
-                        w-full h-8 rounded-md mb-2
+                        w-10 h-10 rounded-lg flex-shrink-0 border border-gray-200
                         ${getColorPreview(color)}
                       `}
                     />
 
                     {/* Color Name */}
-                    <p className="text-xs font-medium text-gray-600 text-center">
-                      {color.name}
-                    </p>
+                    <div className="flex-1 text-left">
+                      <p
+                        className={`text-sm font-medium ${
+                          selectedIndex === index
+                            ? "text-blue-700"
+                            : "text-gray-700"
+                        }`}>
+                        {color.name}
+                      </p>
+                    </div>
 
                     {/* Selected Indicator */}
                     {selectedIndex === index && (
-                      <div className="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full flex items-center justify-center">
+                      <div className="w-5 h-5 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0">
                         <span className="text-white text-xs">✓</span>
                       </div>
                     )}

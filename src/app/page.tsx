@@ -20,7 +20,7 @@ export default function Home() {
         </div>
 
         {/* Theme Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           {/* Theme 1 - Minimalist */}
           <Card className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader className="pb-2">
@@ -181,6 +181,40 @@ export default function Home() {
                   className="w-full bg-gradient-to-r from-slate-700 to-slate-800 text-white hover:from-slate-600 hover:to-slate-700"
                   size="lg">
                   View Elegant Theme
+                </Button>
+              </Link>
+            </CardBody>
+          </Card>
+
+          {/* Theme 6 - Formal */}
+          <Card className="hover:shadow-lg transition-shadow duration-300">
+            <CardHeader className="pb-2">
+              <div className="w-full">
+                <div className="h-32 bg-gradient-to-br from-black via-gray-800 to-gray-900 rounded-lg mb-4 flex items-center justify-center">
+                  <div className="text-center">
+                    <div className="w-8 h-8 bg-white rounded-sm mx-auto mb-2 flex items-center justify-center">
+                      <span className="text-black text-lg font-bold">⚖️</span>
+                    </div>
+                    <div className="text-xs text-white font-medium">
+                      Formal & Distinguished
+                    </div>
+                  </div>
+                </div>
+                <h3 className="text-xl font-semibold text-slate-800">
+                  Theme 6: Formal
+                </h3>
+                <p className="text-sm text-slate-600 mt-2">
+                  Distinguished formal design perfect for legal firms,
+                  consulting, and executive services.
+                </p>
+              </div>
+            </CardHeader>
+            <CardBody className="pt-2">
+              <Link href="/theme6" className="w-full">
+                <Button
+                  className="w-full bg-black text-white hover:bg-gray-800"
+                  size="lg">
+                  View Formal Theme
                 </Button>
               </Link>
             </CardBody>
