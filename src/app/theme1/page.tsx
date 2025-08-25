@@ -1,13 +1,10 @@
 "use client";
 
-import {
-  Button,
-  Card,
-  CardBody,
-  CardHeader,
-  Link as HeroLink,
-} from "@heroui/react";
+import { useState } from "react";
+import { Button, Card, CardBody } from "@heroui/react";
 import Link from "next/link";
+import ColorPicker from "../../components/ColorPicker";
+import { minimalistThemeColors } from "../../configs/themes/theme1";
 
 // Mock data for the business
 const businessData = {
@@ -67,14 +64,20 @@ const menuItems = [
 ];
 
 // Star Rating Component
-const StarRating = ({ rating }: { rating: number }) => {
+const StarRating = ({
+  rating,
+  accent = "teal-500",
+}: {
+  rating: number;
+  accent?: string;
+}) => {
   return (
     <div className="flex items-center gap-1">
       {[...Array(5)].map((_, i) => (
         <span
           key={i}
           className={`text-lg ${
-            i < rating ? "text-teal-500" : "text-gray-300"
+            i < rating ? `text-${accent}` : "text-gray-300"
           }`}>
           ★
         </span>
@@ -85,8 +88,116 @@ const StarRating = ({ rating }: { rating: number }) => {
 };
 
 export default function Theme1() {
+  const [selectedColorIndex, setSelectedColorIndex] = useState(0);
+
+  // Create complete class names for Tailwind CSS
+  const getBackgroundClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-white";
+      case 1:
+        return "bg-slate-50";
+      case 2:
+        return "bg-emerald-50";
+      case 3:
+        return "bg-orange-50";
+      default:
+        return "bg-white";
+    }
+  };
+
+  const getTextPrimaryClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-black";
+      case 1:
+        return "text-slate-900";
+      case 2:
+        return "text-gray-900";
+      case 3:
+        return "text-amber-900";
+      default:
+        return "text-black";
+    }
+  };
+
+  const getTextSecondaryClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-gray-600";
+      case 1:
+        return "text-slate-600";
+      case 2:
+        return "text-gray-700";
+      case 3:
+        return "text-amber-700";
+      default:
+        return "text-gray-600";
+    }
+  };
+
+  const getBorderClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "border-gray-100";
+      case 1:
+        return "border-slate-200";
+      case 2:
+        return "border-emerald-100";
+      case 3:
+        return "border-orange-100";
+      default:
+        return "border-gray-100";
+    }
+  };
+
+  const getButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-teal-500 hover:bg-teal-600";
+      case 1:
+        return "bg-blue-500 hover:bg-blue-600";
+      case 2:
+        return "bg-emerald-500 hover:bg-emerald-600";
+      case 3:
+        return "bg-orange-500 hover:bg-orange-600";
+      default:
+        return "bg-teal-500 hover:bg-teal-600";
+    }
+  };
+
+  const getAccentClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "teal-500";
+      case 1:
+        return "blue-500";
+      case 2:
+        return "emerald-500";
+      case 3:
+        return "orange-500";
+      default:
+        return "teal-500";
+    }
+  };
+
+  const getMenuButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "border-teal-500 text-teal-500 hover:bg-teal-500";
+      case 1:
+        return "border-blue-500 text-blue-500 hover:bg-blue-500";
+      case 2:
+        return "border-emerald-500 text-emerald-500 hover:bg-emerald-500";
+      case 3:
+        return "border-orange-500 text-orange-500 hover:bg-orange-500";
+      default:
+        return "border-teal-500 text-teal-500 hover:bg-teal-500";
+    }
+  };
+
   return (
-    <div className="min-h-screen bg-white">
+    <div className={`min-h-screen ${getBackgroundClass()}`}>
       {/* Navigation */}
       <nav className="border-b border-gray-100 bg-white sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 py-4">
@@ -102,7 +213,7 @@ export default function Theme1() {
       <div className="max-w-6xl mx-auto px-4 py-8 space-y-12">
         {/* Business Info Card */}
         <section>
-          <Card className="border border-gray-100 shadow-sm">
+          <Card className={`border ${getBorderClass()} shadow-sm`}>
             <CardBody className="p-8">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Business Image */}
@@ -118,15 +229,19 @@ export default function Theme1() {
 
                 {/* Business Info */}
                 <div className="order-2 lg:order-2 text-center lg:text-left space-y-6">
-                  <h1 className="text-4xl md:text-5xl font-light text-black tracking-wide">
+                  <h1
+                    className={`text-4xl md:text-5xl font-light ${getTextPrimaryClass()} tracking-wide`}>
                     {businessData.name}
                   </h1>
 
                   <div className="flex justify-center lg:justify-start">
-                    <StarRating rating={businessData.rating} />
+                    <StarRating
+                      rating={businessData.rating}
+                      accent={getAccentClass()}
+                    />
                   </div>
 
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className={`${getTextSecondaryClass()} leading-relaxed`}>
                     {businessData.description}
                   </p>
 
@@ -135,7 +250,7 @@ export default function Theme1() {
                       as="a"
                       href={businessData.website}
                       target="_blank"
-                      className="bg-teal-500 text-white hover:bg-teal-600 px-8 py-3 text-lg font-light"
+                      className={`${getButtonClass()} text-white px-8 py-3 text-lg font-light`}
                       radius="none">
                       Visit Website
                     </Button>
@@ -149,14 +264,17 @@ export default function Theme1() {
         {/* Map Section */}
         <section>
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-light text-black mb-2">Location</h2>
-            <p className="text-gray-600">{businessData.address}</p>
+            <h2 className={`text-3xl font-light ${getTextPrimaryClass()} mb-2`}>
+              Location
+            </h2>
+            <p className={getTextSecondaryClass()}>{businessData.address}</p>
           </div>
 
-          <Card className="border border-gray-100 shadow-sm">
+          <Card className={`border ${getBorderClass()} shadow-sm`}>
             <CardBody className="p-0">
-              <div className="w-full h-80 bg-gray-50 flex items-center justify-center border border-gray-100">
-                <div className="text-center text-gray-500">
+              <div
+                className={`w-full h-80 ${getBackgroundClass()} flex items-center justify-center border ${getBorderClass()}`}>
+                <div className={`text-center ${getTextSecondaryClass()}`}>
                   <div className="text-4xl mb-2">📍</div>
                   <p>Interactive Map</p>
                   <p className="text-sm">{businessData.address}</p>
@@ -169,15 +287,19 @@ export default function Theme1() {
         {/* Menu Grid */}
         <section>
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-light text-black mb-2">Our Menu</h2>
-            <p className="text-gray-600">Carefully curated selections</p>
+            <h2 className={`text-3xl font-light ${getTextPrimaryClass()} mb-2`}>
+              Our Menu
+            </h2>
+            <p className={getTextSecondaryClass()}>
+              Carefully curated selections
+            </p>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
             {menuItems.map((item) => (
               <Card
                 key={item.id}
-                className="border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300 group">
+                className={`border ${getBorderClass()} shadow-sm hover:shadow-md transition-shadow duration-300 group`}>
                 <CardBody className="p-0">
                   <div className="aspect-square overflow-hidden">
                     <img
@@ -187,7 +309,8 @@ export default function Theme1() {
                     />
                   </div>
                   <div className="p-6 text-center">
-                    <h3 className="text-xl font-light text-black mb-4">
+                    <h3
+                      className={`text-xl font-light ${getTextPrimaryClass()} mb-4`}>
                       {item.title}
                     </h3>
                     <Button
@@ -195,7 +318,7 @@ export default function Theme1() {
                       href={item.url}
                       target="_blank"
                       variant="bordered"
-                      className="border-teal-500 text-teal-500 hover:bg-teal-500 hover:text-white"
+                      className={`${getMenuButtonClass()} hover:text-white`}
                       radius="none">
                       Learn More
                     </Button>
@@ -207,10 +330,20 @@ export default function Theme1() {
         </section>
 
         {/* Footer */}
-        <footer className="text-center py-8 border-t border-gray-100">
-          <p className="text-gray-500 text-sm">Theme 1: Minimalist Design</p>
+        <footer className={`text-center py-8 border-t ${getBorderClass()}`}>
+          <p className={`${getTextSecondaryClass()} text-sm`}>
+            Theme 1: Minimalist Design
+          </p>
         </footer>
       </div>
+
+      {/* Color Picker */}
+      <ColorPicker
+        colors={minimalistThemeColors}
+        selectedIndex={selectedColorIndex}
+        onColorChange={setSelectedColorIndex}
+        position="bottom-right"
+      />
     </div>
   );
 }

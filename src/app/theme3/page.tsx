@@ -1,7 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import { Button, Card, CardBody, CardHeader } from "@heroui/react";
 import Link from "next/link";
+import ColorPicker from "../../components/ColorPicker";
+import { professionalThemeColors } from "../../configs/themes/theme3";
 
 // Mock data for the business
 const businessData = {
@@ -61,14 +64,20 @@ const serviceItems = [
 ];
 
 // Star Rating Component
-const StarRating = ({ rating }: { rating: number }) => {
+const StarRating = ({
+  rating,
+  accent = "amber-500",
+}: {
+  rating: number;
+  accent?: string;
+}) => {
   return (
     <div className="flex items-center justify-center gap-1">
       {[...Array(5)].map((_, i) => (
         <span
           key={i}
           className={`text-xl ${
-            i < rating ? "text-amber-500" : "text-gray-300"
+            i < rating ? `text-${accent}` : "text-gray-300"
           }`}>
           ★
         </span>
@@ -81,10 +90,148 @@ const StarRating = ({ rating }: { rating: number }) => {
 };
 
 export default function Theme3() {
+  const [selectedColorIndex, setSelectedColorIndex] = useState(0);
+
+  // Create complete class names for Tailwind CSS
+  const getBackgroundClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-gray-50";
+      case 1:
+        return "bg-blue-50";
+      case 2:
+        return "bg-gray-100";
+      case 3:
+        return "bg-purple-50";
+      default:
+        return "bg-gray-50";
+    }
+  };
+
+  const getPrimaryClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-slate-800";
+      case 1:
+        return "bg-blue-900";
+      case 2:
+        return "bg-gray-900";
+      case 3:
+        return "bg-purple-900";
+      default:
+        return "bg-slate-800";
+    }
+  };
+
+  const getTextPrimaryClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-slate-800";
+      case 1:
+        return "text-blue-900";
+      case 2:
+        return "text-gray-900";
+      case 3:
+        return "text-purple-900";
+      default:
+        return "text-slate-800";
+    }
+  };
+
+  const getTextSecondaryClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-gray-600";
+      case 1:
+        return "text-blue-700";
+      case 2:
+        return "text-gray-700";
+      case 3:
+        return "text-purple-700";
+      default:
+        return "text-gray-600";
+    }
+  };
+
+  const getTextLightClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "text-gray-300";
+      case 1:
+        return "text-blue-300";
+      case 2:
+        return "text-gray-400";
+      case 3:
+        return "text-purple-300";
+      default:
+        return "text-gray-300";
+    }
+  };
+
+  const getAccentClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "amber-500";
+      case 1:
+        return "yellow-500";
+      case 2:
+        return "emerald-500";
+      case 3:
+        return "orange-500";
+      default:
+        return "amber-500";
+    }
+  };
+
+  const getPrimaryButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-slate-800 hover:bg-slate-700";
+      case 1:
+        return "bg-blue-900 hover:bg-blue-800";
+      case 2:
+        return "bg-gray-900 hover:bg-gray-800";
+      case 3:
+        return "bg-purple-900 hover:bg-purple-800";
+      default:
+        return "bg-slate-800 hover:bg-slate-700";
+    }
+  };
+
+  const getSecondaryButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "border-slate-600 text-slate-600 hover:bg-slate-600";
+      case 1:
+        return "border-blue-700 text-blue-700 hover:bg-blue-700";
+      case 2:
+        return "border-gray-700 text-gray-700 hover:bg-gray-700";
+      case 3:
+        return "border-purple-700 text-purple-700 hover:bg-purple-700";
+      default:
+        return "border-slate-600 text-slate-600 hover:bg-slate-600";
+    }
+  };
+
+  const getBorderClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "border-gray-200";
+      case 1:
+        return "border-blue-200";
+      case 2:
+        return "border-gray-300";
+      case 3:
+        return "border-purple-200";
+      default:
+        return "border-gray-200";
+    }
+  };
+
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className={`min-h-screen ${getBackgroundClass()}`}>
       {/* Navigation */}
-      <nav className="bg-slate-800 shadow-lg">
+      <nav className={`${getPrimaryClass()} shadow-lg`}>
         <div className="max-w-7xl mx-auto px-6 py-4">
           <Link
             href="/"
@@ -114,15 +261,20 @@ export default function Theme3() {
 
                 {/* Business Info */}
                 <div className="order-2 lg:order-2 text-center lg:text-left space-y-8">
-                  <h1 className="text-4xl md:text-5xl font-bold text-slate-800 tracking-tight">
+                  <h1
+                    className={`text-4xl md:text-5xl font-bold ${getTextPrimaryClass()} tracking-tight`}>
                     {businessData.name}
                   </h1>
 
                   <div className="flex justify-center lg:justify-start">
-                    <StarRating rating={businessData.rating} />
+                    <StarRating
+                      rating={businessData.rating}
+                      accent={getAccentClass()}
+                    />
                   </div>
 
-                  <p className="text-gray-600 text-lg leading-relaxed">
+                  <p
+                    className={`${getTextSecondaryClass()} text-lg leading-relaxed`}>
                     {businessData.description}
                   </p>
 
@@ -131,7 +283,7 @@ export default function Theme3() {
                       as="a"
                       href={businessData.website}
                       target="_blank"
-                      className="bg-slate-800 text-white hover:bg-slate-700 px-8 py-3 text-lg font-semibold shadow-lg"
+                      className={`${getPrimaryButtonClass()} text-white px-8 py-3 text-lg font-semibold shadow-lg`}
                       radius="none"
                       size="lg">
                       Schedule Consultation
@@ -146,22 +298,28 @@ export default function Theme3() {
         {/* Map Section */}
         <section>
           <div className="text-center mb-10">
-            <h2 className="text-3xl font-bold text-slate-800 mb-3">
+            <h2 className={`text-3xl font-bold ${getTextPrimaryClass()} mb-3`}>
               Our Location
             </h2>
-            <p className="text-gray-600 text-lg">{businessData.address}</p>
+            <p className={`${getTextSecondaryClass()} text-lg`}>
+              {businessData.address}
+            </p>
           </div>
 
           <Card className="bg-white shadow-lg border-0" radius="none">
             <CardBody className="p-8">
-              <div className="w-full h-96 bg-gray-100 flex items-center justify-center border border-gray-200">
-                <div className="text-center text-gray-500">
-                  <div className="text-5xl mb-4 text-slate-600">📍</div>
-                  <p className="text-xl font-semibold text-slate-700 mb-2">
+              <div
+                className={`w-full h-96 ${getBackgroundClass()} flex items-center justify-center border ${getBorderClass()}`}>
+                <div className={`text-center ${getTextSecondaryClass()}`}>
+                  <div className={`text-5xl mb-4 ${getTextPrimaryClass()}`}>
+                    📍
+                  </div>
+                  <p
+                    className={`text-xl font-semibold ${getTextPrimaryClass()} mb-2`}>
                     Professional Office Location
                   </p>
                   <p className="text-lg">{businessData.address}</p>
-                  <p className="text-sm mt-3 text-gray-500">
+                  <p className={`text-sm mt-3 ${getTextSecondaryClass()}`}>
                     Convenient downtown location with parking available
                   </p>
                 </div>
@@ -173,10 +331,10 @@ export default function Theme3() {
         {/* Services Grid */}
         <section>
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-800 mb-4">
+            <h2 className={`text-3xl font-bold ${getTextPrimaryClass()} mb-4`}>
               Our Services
             </h2>
-            <p className="text-gray-600 text-lg">
+            <p className={`${getTextSecondaryClass()} text-lg`}>
               Comprehensive business solutions tailored to your needs
             </p>
           </div>
@@ -196,7 +354,8 @@ export default function Theme3() {
                     />
                   </div>
                   <div className="p-8">
-                    <h3 className="text-xl font-bold text-slate-800 mb-4">
+                    <h3
+                      className={`text-xl font-bold ${getTextPrimaryClass()} mb-4`}>
                       {item.title}
                     </h3>
                     <Button
@@ -204,7 +363,7 @@ export default function Theme3() {
                       href={item.url}
                       target="_blank"
                       variant="bordered"
-                      className="border-slate-600 text-slate-600 hover:bg-slate-600 hover:text-white font-semibold w-full"
+                      className={`${getSecondaryButtonClass()} hover:text-white font-semibold w-full`}
                       radius="none">
                       Learn More
                     </Button>
@@ -217,12 +376,15 @@ export default function Theme3() {
 
         {/* Contact Section */}
         <section>
-          <Card className="bg-slate-800 shadow-lg border-0" radius="none">
+          <Card
+            className={`${getPrimaryClass()} shadow-lg border-0`}
+            radius="none">
             <CardBody className="p-12 text-center">
               <h2 className="text-3xl font-bold text-white mb-4">
                 Ready to Get Started?
               </h2>
-              <p className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">
+              <p
+                className={`${getTextLightClass()} text-lg mb-8 max-w-2xl mx-auto`}>
                 Contact us today to discuss how we can help your business
                 achieve its goals.
               </p>
@@ -246,12 +408,20 @@ export default function Theme3() {
         </section>
 
         {/* Footer */}
-        <footer className="text-center py-8 border-t border-gray-200">
-          <p className="text-gray-500">
+        <footer className={`text-center py-8 border-t ${getBorderClass()}`}>
+          <p className={getTextSecondaryClass()}>
             Theme 3: Professional & Corporate Design
           </p>
         </footer>
       </div>
+
+      {/* Color Picker */}
+      <ColorPicker
+        colors={professionalThemeColors}
+        selectedIndex={selectedColorIndex}
+        onColorChange={setSelectedColorIndex}
+        position="bottom-right"
+      />
     </div>
   );
 }

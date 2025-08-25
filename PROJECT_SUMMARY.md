@@ -32,6 +32,13 @@ src/
 │   │   └── page.tsx            # Colorful theme page
 │   └── theme3/
 │       └── page.tsx            # Professional theme page
+├── components/
+│   └── ColorPicker.tsx         # Reusable floating color picker component
+├── configs/
+│   └── themes/
+│       ├── theme1.ts           # Minimalist theme color configurations
+│       ├── theme2.ts           # Colorful theme color configurations
+│       └── theme3.ts           # Professional theme color configurations
 ├── lib/                        # Utility functions
 └── store/                      # State management
 ```
@@ -39,16 +46,19 @@ src/
 ## 🎨 Design Themes
 
 ### Theme 1: Minimalist
+
 **Business Type:** Zen Coffee House  
 **Target Audience:** Modern, sophisticated businesses (cafes, boutiques, minimalist brands)
 
 **Design Philosophy:**
+
 - Clean, uncluttered layouts
 - Abundant whitespace
 - Subtle interactions
 - Focus on content and typography
 
 **Color Palette:**
+
 - **Primary:** White (`#FFFFFF`)
 - **Secondary:** Black (`#000000`)
 - **Accent:** Teal (`#14B8A6` - `teal-500`)
@@ -56,6 +66,7 @@ src/
 - **Borders:** Light gray (`border-gray-100`)
 
 **Key Features:**
+
 - Sharp, clean lines with `radius="none"`
 - Light typography (`font-light`)
 - Minimal shadows (`shadow-sm`)
@@ -63,16 +74,19 @@ src/
 - Professional business image (coffee house interior)
 
 ### Theme 2: Colorful
+
 **Business Type:** Rainbow Bites Café  
 **Target Audience:** Creative businesses, children's services, fun restaurants
 
 **Design Philosophy:**
+
 - Vibrant, playful design
 - High contrast elements
 - Gradient backgrounds
 - Engaging animations and effects
 
 **Color Palette:**
+
 - **Primary Gradients:**
   - Pink to Purple: `from-pink-400 via-purple-500 to-blue-500`
   - Yellow to Pink: `from-yellow-400 via-pink-500 to-purple-600`
@@ -86,6 +100,7 @@ src/
 - **Text:** White with drop shadows
 
 **Key Features:**
+
 - Rounded corners (`rounded-2xl`, `radius="full"`)
 - Bold typography (`font-bold`)
 - Heavy shadows (`shadow-2xl`)
@@ -94,16 +109,19 @@ src/
 - Vibrant café interior image
 
 ### Theme 3: Professional
+
 **Business Type:** Sterling & Associates  
 **Target Audience:** Professional services, consulting firms, law offices
 
 **Design Philosophy:**
+
 - Corporate, trustworthy appearance
 - Clean, structured layouts
 - Subtle elegance
 - Business-focused functionality
 
 **Color Palette:**
+
 - **Primary:** Navy/Slate (`slate-800`, `slate-700`)
 - **Secondary:** Gray (`gray-50`, `gray-100`, `gray-600`)
 - **Background:** Light gray (`bg-gray-50`)
@@ -111,6 +129,7 @@ src/
 - **Text:** Slate shades (`text-slate-800`, `text-slate-700`)
 
 **Key Features:**
+
 - Sharp, angular design with `radius="none"`
 - No rounded corners for modern corporate look
 - Professional typography (`font-bold`, `font-semibold`)
@@ -121,12 +140,14 @@ src/
 ## 📱 Responsive Design
 
 ### Mobile-First Approach
+
 - **Grid Layout:** 2 columns on mobile (`grid-cols-2`)
 - **Image Positioning:** Images appear above content on mobile
 - **Typography:** Responsive text sizes (`text-lg md:text-2xl`)
 - **Spacing:** Adaptive padding and margins
 
 ### Breakpoints
+
 - **Mobile:** Default (< 768px)
 - **Tablet:** `md:` (≥ 768px)
 - **Desktop:** `lg:` (≥ 1024px)
@@ -134,6 +155,7 @@ src/
 ## 🎯 Style Guide
 
 ### Typography Scale
+
 ```css
 /* Headers */
 h1: text-4xl md:text-5xl (Theme 1 & 3), text-4xl md:text-6xl (Theme 2)
@@ -145,6 +167,7 @@ body: text-lg (descriptions), text-sm (small text)
 ```
 
 ### Spacing System
+
 ```css
 /* Padding */
 Card padding: p-8 (desktop), p-3 md:p-6 (Theme 2 mobile)
@@ -156,6 +179,7 @@ Gap spacing: gap-3 md:gap-6 lg:gap-8
 ```
 
 ### Component Patterns
+
 ```css
 /* Cards */
 Theme 1: border border-gray-100 shadow-sm
@@ -171,17 +195,20 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 ## 🖼️ Image Configuration
 
 ### Business Images
+
 - **Aspect Ratios:** `aspect-[4/3]` (mobile), `aspect-[3/2]` (desktop)
 - **Sources:** High-quality Unsplash images
 - **Alt Text:** Descriptive for accessibility
 
 ### Menu/Service Images
+
 - **Aspect Ratios:** `aspect-square` (menu items), `aspect-video` (services)
 - **Hover Effects:** `group-hover:scale-105` (Theme 1 & 3), `group-hover:scale-110` (Theme 2)
 
 ## 🚀 Features Implemented
 
 ### Core Functionality
+
 - ✅ Theme navigation from main page
 - ✅ Responsive design (mobile-first)
 - ✅ Business info cards with ratings
@@ -190,11 +217,113 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 - ✅ External link functionality
 
 ### Enhanced Features
+
 - ✅ 2-column mobile menu layout
 - ✅ Business images in info sections
 - ✅ Sharp, modern cards for Theme 3
 - ✅ Responsive typography and spacing
 - ✅ Hover animations and transitions
+
+### Dynamic Color System
+
+- ✅ **4 color variations per theme** (12 total color schemes)
+- ✅ **Real-time color switching** with floating color picker
+- ✅ **Structured color configurations** in separate TypeScript files
+- ✅ **Reusable ColorPicker component** with positioning options
+- ✅ **Dynamic Tailwind class application** for all theme elements
+- ✅ **Gradient support** for colorful themes
+- ✅ **Professional color schemes** for corporate themes
+
+## 🎨 Dynamic Color System
+
+### Overview
+
+Each theme now supports **4 different color variations** that users can switch between in real-time using a floating color picker component. This allows users to see how different color schemes affect the overall design and feel of each theme.
+
+### Color Configuration Structure
+
+#### Theme 1 (Minimalist) - Available Color Schemes:
+
+1. **Classic Teal** (Default) - Clean white with teal accents
+2. **Ocean Blue** - Slate backgrounds with blue accents
+3. **Forest Green** - Emerald tones with green accents
+4. **Warm Orange** - Warm orange and amber palette
+
+#### Theme 2 (Colorful) - Available Color Schemes:
+
+1. **Rainbow Burst** (Default) - Pink, purple, blue gradients
+2. **Sunset Vibes** - Orange, red, pink gradients
+3. **Ocean Waves** - Cyan, blue, teal gradients
+4. **Forest Magic** - Green, emerald, lime gradients
+
+#### Theme 3 (Professional) - Available Color Schemes:
+
+1. **Corporate Navy** (Default) - Slate and navy professional colors
+2. **Executive Blue** - Deep blue corporate palette
+3. **Modern Charcoal** - Gray and charcoal modern look
+4. **Elegant Purple** - Purple professional theme
+
+### ColorPicker Component Features
+
+The `ColorPicker` component (`src/components/ColorPicker.tsx`) provides:
+
+- **Visual color preview** on floating button
+- **Interactive color palette** with click-to-select
+- **4 positioning options** (bottom-right, bottom-left, top-right, top-left)
+- **Real-time theme switching** with smooth transitions
+- **Responsive design** that works on mobile and desktop
+
+### Implementation Guide
+
+#### 1. Adding Color Configurations
+
+Create color arrays in `src/configs/themes/themeX.ts`:
+
+```typescript
+export const themeColors = [
+  {
+    name: "Color Scheme Name",
+    primary: "tailwind-color-class",
+    accent: "accent-color-class",
+    // ... other color properties
+  },
+  // ... 3 more color variations
+];
+```
+
+#### 2. Using in Theme Pages
+
+```typescript
+import { useState } from "react";
+import ColorPicker from "../../components/ColorPicker";
+import { themeColors } from "../../configs/themes/theme1";
+
+export default function ThemePage() {
+  const [selectedColorIndex, setSelectedColorIndex] = useState(0);
+  const currentColors = themeColors[selectedColorIndex];
+
+  return (
+    <div className={`bg-${currentColors.background}`}>
+      {/* Theme content with dynamic colors */}
+
+      <ColorPicker
+        colors={themeColors}
+        selectedIndex={selectedColorIndex}
+        onColorChange={setSelectedColorIndex}
+        position="bottom-right"
+      />
+    </div>
+  );
+}
+```
+
+#### 3. Dynamic Class Application
+
+Apply colors using template literals:
+
+```typescript
+className={`bg-${currentColors.primary} text-${currentColors.text.primary}`}
+```
 
 ## 🎨 Design Principles
 
@@ -207,6 +336,7 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 ## 📊 Business Data Structure
 
 Each theme includes:
+
 - Business name and description
 - 5-star rating system
 - Contact information

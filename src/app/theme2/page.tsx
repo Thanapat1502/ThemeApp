@@ -1,7 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import { Button, Card, CardBody, CardHeader } from "@heroui/react";
 import Link from "next/link";
+import ColorPicker from "../../components/ColorPicker";
+import { colorfulThemeColors } from "../../configs/themes/theme2";
 
 // Mock data for the business
 const businessData = {
@@ -72,8 +75,116 @@ const StarRating = ({ rating }: { rating: number }) => {
 };
 
 export default function Theme2() {
+  const [selectedColorIndex, setSelectedColorIndex] = useState(0);
+
+  // Create complete class names for Tailwind CSS
+  const getBackgroundClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500";
+      case 1:
+        return "bg-gradient-to-br from-red-400 via-pink-500 to-purple-500";
+      case 2:
+        return "bg-gradient-to-br from-blue-400 via-cyan-500 to-teal-500";
+      case 3:
+        return "bg-gradient-to-br from-emerald-400 via-green-500 to-lime-500";
+      default:
+        return "bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500";
+    }
+  };
+
+  const getPrimaryGradientClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600";
+      case 1:
+        return "bg-gradient-to-r from-orange-400 via-red-500 to-pink-600";
+      case 2:
+        return "bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-600";
+      case 3:
+        return "bg-gradient-to-r from-green-400 via-emerald-500 to-teal-600";
+      default:
+        return "bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600";
+    }
+  };
+
+  const getAccentGradientClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-gradient-to-r from-green-400 to-blue-500";
+      case 1:
+        return "bg-gradient-to-r from-yellow-400 to-red-500";
+      case 2:
+        return "bg-gradient-to-r from-teal-400 to-blue-500";
+      case 3:
+        return "bg-gradient-to-r from-lime-400 to-green-500";
+      default:
+        return "bg-gradient-to-r from-green-400 to-blue-500";
+    }
+  };
+
+  const getButtonClass = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return "bg-white text-purple-600 hover:bg-yellow-300 hover:text-purple-700";
+      case 1:
+        return "bg-white text-red-600 hover:bg-orange-300 hover:text-red-700";
+      case 2:
+        return "bg-white text-blue-600 hover:bg-cyan-300 hover:text-blue-700";
+      case 3:
+        return "bg-white text-emerald-600 hover:bg-green-300 hover:text-emerald-700";
+      default:
+        return "bg-white text-purple-600 hover:bg-yellow-300 hover:text-purple-700";
+    }
+  };
+
+  const getMenuGradients = () => {
+    switch (selectedColorIndex) {
+      case 0:
+        return [
+          "from-pink-500 to-rose-500",
+          "from-purple-500 to-indigo-500",
+          "from-blue-500 to-cyan-500",
+          "from-green-500 to-emerald-500",
+          "from-yellow-500 to-orange-500",
+        ];
+      case 1:
+        return [
+          "from-red-500 to-pink-500",
+          "from-orange-500 to-red-500",
+          "from-yellow-500 to-orange-500",
+          "from-pink-500 to-purple-500",
+          "from-purple-500 to-pink-500",
+        ];
+      case 2:
+        return [
+          "from-blue-500 to-cyan-500",
+          "from-cyan-500 to-teal-500",
+          "from-teal-500 to-blue-500",
+          "from-indigo-500 to-blue-500",
+          "from-blue-500 to-indigo-500",
+        ];
+      case 3:
+        return [
+          "from-green-500 to-emerald-500",
+          "from-emerald-500 to-teal-500",
+          "from-lime-500 to-green-500",
+          "from-teal-500 to-cyan-500",
+          "from-green-500 to-lime-500",
+        ];
+      default:
+        return [
+          "from-pink-500 to-rose-500",
+          "from-purple-500 to-indigo-500",
+          "from-blue-500 to-cyan-500",
+          "from-green-500 to-emerald-500",
+          "from-yellow-500 to-orange-500",
+        ];
+    }
+  };
+
   return (
-    <div className="min-h-screen bg-gradient-to-br from-pink-400 via-purple-500 to-blue-500">
+    <div className={`min-h-screen ${getBackgroundClass()}`}>
       {/* Navigation */}
       <nav className="bg-white/10 backdrop-blur-md sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-4 py-4">
@@ -89,7 +200,7 @@ export default function Theme2() {
       <div className="max-w-6xl mx-auto px-4 py-8 space-y-12">
         {/* Business Info Card */}
         <section>
-          <Card className="bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600 border-0 shadow-2xl">
+          <Card className={`${getPrimaryGradientClass()} border-0 shadow-2xl`}>
             <CardBody className="p-8">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Business Image */}
@@ -122,7 +233,7 @@ export default function Theme2() {
                       as="a"
                       href={businessData.website}
                       target="_blank"
-                      className="bg-white text-purple-600 hover:bg-yellow-300 hover:text-purple-700 px-10 py-4 text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300"
+                      className={`${getButtonClass()} px-10 py-4 text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300`}
                       radius="full"
                       size="lg">
                       🌈 Visit Our Website 🌈
@@ -145,7 +256,7 @@ export default function Theme2() {
             </p>
           </div>
 
-          <Card className="bg-gradient-to-r from-green-400 to-blue-500 border-0 shadow-2xl">
+          <Card className={`${getAccentGradientClass()} border-0 shadow-2xl`}>
             <CardBody className="p-6">
               <div className="w-full h-80 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border-4 border-white/30">
                 <div className="text-center text-white">
@@ -176,13 +287,7 @@ export default function Theme2() {
 
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 lg:gap-8">
             {menuItems.map((item, index) => {
-              const gradients = [
-                "from-pink-500 to-rose-500",
-                "from-purple-500 to-indigo-500",
-                "from-blue-500 to-cyan-500",
-                "from-green-500 to-emerald-500",
-                "from-yellow-500 to-orange-500",
-              ];
+              const gradients = getMenuGradients();
 
               return (
                 <Card
@@ -231,6 +336,14 @@ export default function Theme2() {
           </div>
         </footer>
       </div>
+
+      {/* Color Picker */}
+      <ColorPicker
+        colors={colorfulThemeColors}
+        selectedIndex={selectedColorIndex}
+        onColorChange={setSelectedColorIndex}
+        position="bottom-right"
+      />
     </div>
   );
 }
