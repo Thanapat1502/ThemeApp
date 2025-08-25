@@ -51,7 +51,7 @@ const activityItems = [
     id: 5,
     title: "ทัวร์พายเรือคายัค",
     image:
-      "https://images.unsplash.com/photo-1502780402662-acc01917e4e6?w=400&h=300&fit=crop",
+      "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop",
     url: "https://example.com/kayak",
   },
   {

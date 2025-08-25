@@ -22,7 +22,7 @@ export default function Home() {
         {/* Theme Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           {/* Theme 1 - Minimalist */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-white to-slate-50 border border-slate-200 rounded-lg mb-4 flex items-center justify-center">
@@ -52,7 +52,7 @@ export default function Home() {
           </Card>
 
           {/* Theme 2 - Thai Luxury */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-black via-gray-900 to-gray-800 rounded-lg mb-4 flex items-center justify-center">
@@ -86,7 +86,7 @@ export default function Home() {
           </Card>
 
           {/* Theme 3 - Professional */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-slate-700 to-slate-800 rounded-lg mb-4 flex items-center justify-center">
@@ -118,7 +118,7 @@ export default function Home() {
           </Card>
 
           {/* Theme 4 - Tropical */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-cyan-400 via-blue-500 to-teal-600 rounded-lg mb-4 flex items-center justify-center">
@@ -152,7 +152,7 @@ export default function Home() {
           </Card>
 
           {/* Theme 5 - Elegant Glass */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-slate-800 via-slate-700 to-slate-600 rounded-lg mb-4 flex items-center justify-center relative overflow-hidden">
@@ -186,7 +186,7 @@ export default function Home() {
           </Card>
 
           {/* Theme 6 - Formal */}
-          <Card className="hover:shadow-lg transition-shadow duration-300">
+          <Card className="hover:shadow-lg transition-shadow duration-300 bg-white">
             <CardHeader className="pb-2">
               <div className="w-full">
                 <div className="h-32 bg-gradient-to-br from-black via-gray-800 to-gray-900 rounded-lg mb-4 flex items-center justify-center">
@@ -274,7 +274,7 @@ export default function Home() {
 
         {/* Manual Section */}
         <div className="mt-16 max-w-4xl mx-auto">
-          <Card className="p-8">
+          <Card className="p-8 bg-white">
             <h2 className="text-3xl font-bold text-slate-800 mb-6 text-center">
               คู่มือการใช้งาน
             </h2>

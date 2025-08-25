@@ -213,21 +213,6 @@ export default function Theme6() {
     }
   };
 
-  const getAccentClass = () => {
-    switch (selectedColorIndex) {
-      case 0:
-        return "yellow-500";
-      case 1:
-        return "amber-500";
-      case 2:
-        return "emerald-500";
-      case 3:
-        return "yellow-400";
-      default:
-        return "yellow-500";
-    }
-  };
-
   return (
     <div className={`min-h-screen ${getBackgroundClass()}`}>
       {/* Navigation */}
@@ -269,7 +254,7 @@ export default function Theme6() {
                   <div className="flex justify-center lg:justify-start">
                     <StarRating
                       rating={businessData.rating}
-                      accent={getAccentClass()}
+                      accent="yellow-500"
                     />
                   </div>
 

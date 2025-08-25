@@ -213,7 +213,7 @@ export default function Theme1() {
       <div className="max-w-6xl mx-auto px-4 py-8 space-y-12">
         {/* Business Info Card */}
         <section>
-          <Card className={`border ${getBorderClass()} shadow-sm`}>
+          <Card className="bg-white border border-gray-200 shadow-sm">
             <CardBody className="p-8">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Business Image */}
@@ -270,7 +270,7 @@ export default function Theme1() {
             <p className={getTextSecondaryClass()}>{businessData.address}</p>
           </div>
 
-          <Card className={`border ${getBorderClass()} shadow-sm`}>
+          <Card className="bg-white border border-gray-200 shadow-sm">
             <CardBody className="p-0">
               <div className="w-full h-80 overflow-hidden">
                 <iframe
@@ -300,7 +300,7 @@ export default function Theme1() {
             {menuItems.map((item) => (
               <Card
                 key={item.id}
-                className={`border ${getBorderClass()} shadow-sm hover:shadow-md transition-shadow duration-300 group`}>
+                className="bg-white border border-gray-200 shadow-sm hover:shadow-md transition-shadow duration-300 group">
                 <CardBody className="p-0">
                   <div className="aspect-square overflow-hidden">
                     <img

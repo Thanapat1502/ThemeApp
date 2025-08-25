@@ -168,21 +168,6 @@ export default function Theme3() {
     }
   };
 
-  const getAccentClass = () => {
-    switch (selectedColorIndex) {
-      case 0:
-        return "amber-500";
-      case 1:
-        return "yellow-500";
-      case 2:
-        return "emerald-500";
-      case 3:
-        return "orange-500";
-      default:
-        return "amber-500";
-    }
-  };
-
   const getPrimaryButtonClass = () => {
     switch (selectedColorIndex) {
       case 0:
@@ -269,7 +254,7 @@ export default function Theme3() {
                   <div className="flex justify-center lg:justify-start">
                     <StarRating
                       rating={businessData.rating}
-                      accent={getAccentClass()}
+                      accent="yellow-500"
                     />
                   </div>
 
