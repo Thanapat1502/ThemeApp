@@ -1,11 +1,11 @@
-# Theme Demo Website - Project Summary
+# AppThai Theme - Project Summary
 
 ## 📋 Project Overview
 
-**Project Name:** Theme Demo Website  
-**Description:** A showcase website demonstrating three distinct design themes for small community businesses. Each theme presents a complete business profile with unique styling approaches, from minimalist to colorful to professional corporate designs.
+**Project Name:** AppThai Theme - ตัวอย่างธีมไทย
+**Description:** A comprehensive Thai-focused theme showcase demonstrating 6 distinct design themes for diverse business types. Each theme presents a complete business profile with unique styling approaches, Google Maps integration, and full Thai language support.
 
-**Purpose:** To provide small business owners with visual examples of different website themes they can choose from, each tailored to different business types and brand personalities.
+**Purpose:** To provide Thai business owners and developers with visual examples of different website themes, featuring authentic Thai content, real Thailand locations, and comprehensive Thai language interface with user manual.
 
 ## 🛠️ Tech Stack
 

@@ -1,19 +1,20 @@
-# Next.js + HeroUI Project
+# AppThai Theme - ตัวอย่างธีมไทย
 
-A modern, SEO-optimized web application built with Next.js 15, TypeScript, Tailwind CSS 3.4.5, and HeroUI components.
+สำรวจธีมการออกแบบ 6 แบบที่แตกต่างกันสำหรับธุรกิจหลากหลายประเภท พร้อมแผนที่ Google Maps ของประเทศไทยและคู่มือการใช้งานภาษาไทย
+
+A modern Thai-focused theme showcase built with Next.js 15, TypeScript, Tailwind CSS 3.4.5, and HeroUI components, featuring 6 different business themes with Google Maps integration and comprehensive Thai language support.
 
 ## 🚀 Features
 
-- ⚡ **Next.js 15** with App Router
-- 🔷 **TypeScript** for type safety
-- 🎨 **Tailwind CSS 3.4.5** for styling
-- 🎯 **HeroUI** for beautiful React components
-- 🌙 **Dark/Light mode** with next-themes
-- 📱 **Responsive design**
-- 🔍 **SEO optimized** with comprehensive meta tags
-- 🤖 **Robots.txt** and **Sitemap.xml** included
-- 📄 **PWA manifest** for progressive web app support
-- ⚡ **Turbopack** for fast development
+- 🇹🇭 **6 Thai Business Themes** - Minimalist, Thai Luxury, Professional, Tropical, Elegant Glass, Formal
+- 🗺️ **Google Maps Integration** - Real Thailand locations across Bangkok and Phuket
+- 🌐 **Full Thai Language Support** - Complete Thai translation with cultural context
+- 🎨 **Dynamic Color Switching** - 3-4 color variations per theme
+- 📱 **Responsive Design** - Works perfectly on mobile and desktop
+- 📖 **Thai User Manual** - Complete usage instructions in Thai
+- ⚡ **Next.js 15** with App Router and TypeScript
+- 🎯 **HeroUI Components** with Tailwind CSS styling
+- 🔍 **SEO Optimized** for Thai and international audiences
 
 ## 🛠️ Tech Stack
 
@@ -94,21 +95,44 @@ Update the metadata in `src/app/layout.tsx` to match your project:
 
 All HeroUI components are available. Check the [HeroUI documentation](https://heroui.com/docs) for usage examples.
 
+## 📖 Usage Manual / คู่มือการใช้งาน
+
+### 🌐 Viewing Different Themes / ดูธีมต่างๆ
+
+1. Click any theme card on the home page / คลิกการ์ดธีมใดๆ ในหน้าแรก
+2. Each theme shows a different business type / แต่ละธีมแสดงประเภทธุรกิจที่แตกต่างกัน
+
+### 🎨 Changing Colors / เปลี่ยนสี
+
+1. Look for color picker buttons at bottom-right / มองหาปุ่มเปลี่ยนสีที่มุมล่างขวา
+2. Click different colored circles to change theme colors / คลิกวงกลมสีต่างๆ เพื่อเปลี่ยนสีธีม
+3. Each theme has 3-4 color variations / แต่ละธีมมีสี 3-4 แบบให้เลือก
+
+### 📱 Mobile View / ดูในมือถือ
+
+**Google Chrome:**
+
+1. Press F12 or right-click → "Inspect" / กด F12 หรือคลิกขวา → "ตรวจสอบ"
+2. Click mobile icon 📱 or press Ctrl+Shift+M / คลิกไอคอนมือถือ 📱 หรือกด Ctrl+Shift+M
+3. Select mobile device size / เลือกขนาดหน้าจอมือถือ
+
+**Microsoft Edge:**
+
+1. Press F12 or right-click → "Inspect" / กด F12 หรือคลิกขวา → "ตรวจสอบ"
+2. Click "Toggle device emulation" 📱 / คลิก "Toggle device emulation" 📱
+3. Choose mobile device from list / เลือกอุปกรณ์มือถือจากรายการ
+
+### 🗺️ Google Maps
+
+- All themes show real Thailand locations / ทุกธีมแสดงสถานที่จริงในประเทศไทย
+- Maps are fully interactive with zoom and navigation / แผนที่ใช้งานได้เต็มรูปแบบ
+
 ## 📚 Documentation
 
 - [Next.js Documentation](https://nextjs.org/docs)
 - [HeroUI Documentation](https://heroui.com/docs)
 - [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [TypeScript Documentation](https://www.typescriptlang.org/docs)
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.

@@ -6,12 +6,12 @@ import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { minimalistThemeColors } from "../../configs/themes/theme1";
 
-// Mock data for the business
+// ข้อมูลจำลองสำหรับธุรกิจ
 const businessData = {
-  name: "Zen Coffee House",
+  name: "เซน คอฟฟี่ เฮาส์",
   rating: 5,
   description:
-    "A minimalist coffee experience focused on quality beans and serene atmosphere. We believe in simplicity, sustainability, and exceptional coffee.",
+    "ประสบการณ์กาแฟมินิมอลที่เน้นเมล็ดกาแฟคุณภาพและบรรยากาศเงียบสงบ เราเชื่อในความเรียบง่าย ความยั่งยืน และกาแฟที่ยอดเยี่ยม",
   website: "https://zencoffeehouse.com",
   address: "123 ถนนสุขุมวิท แขวงคลองเตย เขตคลองเตย กรุงเทพมหานคร",
   mapEmbedUrl:
@@ -21,42 +21,42 @@ const businessData = {
 const menuItems = [
   {
     id: 1,
-    title: "Signature Espresso",
+    title: "เอสเปรสโซ่ซิกเนเจอร์",
     image:
       "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&h=300&fit=crop",
     url: "https://example.com/espresso",
   },
   {
     id: 2,
-    title: "Cold Brew",
+    title: "โคลด์บรู",
     image:
       "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop",
     url: "https://example.com/coldbrew",
   },
   {
     id: 3,
-    title: "Matcha Latte",
+    title: "มัทฉะลาเต้",
     image:
       "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=400&h=300&fit=crop",
     url: "https://example.com/matcha",
   },
   {
     id: 4,
-    title: "Artisan Pastries",
+    title: "ขนมอบฝีมือ",
     image:
       "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=300&fit=crop",
     url: "https://example.com/pastries",
   },
   {
     id: 5,
-    title: "Pour Over",
+    title: "พอร์โอเวอร์",
     image:
       "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&h=300&fit=crop",
     url: "https://example.com/pourover",
   },
   {
     id: 6,
-    title: "Specialty Beans",
+    title: "เมล็ดกาแฟพิเศษ",
     image:
       "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=300&fit=crop",
     url: "https://example.com/beans",
@@ -252,7 +252,7 @@ export default function Theme1() {
                       target="_blank"
                       className={`${getButtonClass()} text-white px-8 py-3 text-lg font-light`}
                       radius="none">
-                      Visit Website
+                      เยี่ยมชมเว็บไซต์
                     </Button>
                   </div>
                 </div>
@@ -291,11 +291,9 @@ export default function Theme1() {
         <section>
           <div className="text-center mb-12">
             <h2 className={`text-3xl font-light ${getTextPrimaryClass()} mb-2`}>
-              Our Menu
+              เมนูของเรา
             </h2>
-            <p className={getTextSecondaryClass()}>
-              Carefully curated selections
-            </p>
+            <p className={getTextSecondaryClass()}>คัดสรรมาอย่างพิถีพิถัน</p>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">

@@ -6,12 +6,12 @@ import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { tropicalThemeColors } from "../../configs/themes/theme4";
 
-// Mock data for the tropical tour business
+// ข้อมูลจำลองสำหรับธุรกิจทัวร์เขตร้อน
 const businessData = {
-  name: "Paradise Adventures",
+  name: "พาราไดซ์ แอดเวนเจอร์",
   rating: 5,
   description:
-    "Discover the magic of tropical paradise with our unforgettable tours and activities. From pristine beaches to lush rainforests, we'll take you on adventures that create memories for a lifetime.",
+    "ค้นพบความมหัศจรรย์ของสวรรค์เขตร้อนด้วยทัวร์และกิจกรรมที่น่าจดจำของเรา จากชายหาดที่บริสุทธิ์ไปจนถึงป่าฝนเขียวชอุ่ม เราจะพาคุณไปผจญภัยที่สร้างความทรงจำตลอดชีวิต",
   website: "https://paradiseadventures.com",
   address: "456 หาดป่าตอง ตำบลป่าตอง อำเภอกะทู้ จังหวัดภูเก็ต",
   mapEmbedUrl:
@@ -21,42 +21,42 @@ const businessData = {
 const activityItems = [
   {
     id: 1,
-    title: "Snorkeling Adventure",
+    title: "การผจญภัยดำน้ำตื้น",
     image:
       "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop",
     url: "https://example.com/snorkeling",
   },
   {
     id: 2,
-    title: "Sunset Sailing",
+    title: "แล่นเรือชมพระอาทิตย์ตก",
     image:
       "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop",
     url: "https://example.com/sailing",
   },
   {
     id: 3,
-    title: "Jungle Hiking",
+    title: "เดินป่าในป่าฝน",
     image:
       "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=300&fit=crop",
     url: "https://example.com/hiking",
   },
   {
     id: 4,
-    title: "Beach Volleyball",
+    title: "วอลเลย์บอลชายหาด",
     image:
       "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400&h=300&fit=crop",
     url: "https://example.com/volleyball",
   },
   {
     id: 5,
-    title: "Kayak Tours",
+    title: "ทัวร์พายเรือคายัค",
     image:
       "https://images.unsplash.com/photo-1502780402662-acc01917e4e6?w=400&h=300&fit=crop",
     url: "https://example.com/kayak",
   },
   {
     id: 6,
-    title: "Scuba Diving",
+    title: "ดำน้ำลึก",
     image:
       "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop",
     url: "https://example.com/diving",
@@ -325,7 +325,7 @@ export default function Theme4() {
         <section>
           <div className="text-center mb-8">
             <h2 className="text-4xl font-bold text-slate-800 mb-4 drop-shadow-lg">
-              🗺️ Find Paradise
+              🗺️ สถานที่สุดวิเศษ
             </h2>
             <p className="text-slate-600 text-xl font-semibold drop-shadow">
               {businessData.address}
@@ -335,20 +335,17 @@ export default function Theme4() {
           <Card
             className={`${getSecondaryGradientClass()} border-0 shadow-2xl`}
             radius="lg">
-            <CardBody className="p-6">
-              <div className="w-full h-80 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border-4 border-white/30">
-                <div className="text-center text-white">
-                  <div className="text-6xl mb-4">🏝️</div>
-                  <p className="text-2xl font-bold mb-2 drop-shadow">
-                    Paradise Location
-                  </p>
-                  <p className="text-lg font-semibold drop-shadow">
-                    {businessData.address}
-                  </p>
-                  <p className="text-sm mt-2 opacity-80">
-                    Your tropical adventure starts here!
-                  </p>
-                </div>
+            <CardBody className="p-0">
+              <div className="w-full h-80 overflow-hidden rounded-2xl">
+                <iframe
+                  src={businessData.mapEmbedUrl}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Business Location"></iframe>
               </div>
             </CardBody>
           </Card>
@@ -358,10 +355,10 @@ export default function Theme4() {
         <section>
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-slate-800 mb-4 drop-shadow-lg">
-              🌊 Amazing Activities
+              🌊 กิจกรรมสุดมหัศจรรย์
             </h2>
             <p className="text-slate-600 text-xl font-semibold drop-shadow">
-              Adventure awaits at every turn!
+              การผจญภัยรอคุณอยู่ทุกมุม!
             </p>
           </div>
 

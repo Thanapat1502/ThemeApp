@@ -266,7 +266,10 @@ export default function Home() {
 
         {/* Footer */}
         <div className="text-center text-slate-500 text-sm">
-          <p>Built with Next.js, TypeScript, Tailwind CSS, and Hero UI</p>
+          <p>
+            AppThai Theme - สร้างด้วย Next.js, TypeScript, Tailwind CSS และ Hero
+            UI
+          </p>
         </div>
 
         {/* Manual Section */}

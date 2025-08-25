@@ -6,12 +6,12 @@ import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { professionalThemeColors } from "../../configs/themes/theme3";
 
-// Mock data for the business
+// ข้อมูลจำลองสำหรับธุรกิจ
 const businessData = {
-  name: "Sterling & Associates",
+  name: "สเตอร์ลิง แอนด์ แอสโซซิเอทส์",
   rating: 5,
   description:
-    "Premier consulting firm specializing in strategic business solutions, financial advisory, and corporate restructuring. We deliver excellence through expertise, integrity, and innovative thinking.",
+    "บริษัทที่ปรึกษาชั้นนำที่เชี่ยวชาญด้านโซลูชันธุรกิจเชิงกลยุทธ์ การให้คำปรึกษาทางการเงิน และการปรับโครงสร้างองค์กร เรามอบความเป็นเลิศผ่านความเชี่ยวชาญ ความซื่อสัตย์ และการคิดเชิงนวัตกรรม",
   website: "https://sterlingassociates.com",
   address: "789 ถนนสาทร แขวงยานนาวา เขตสาทร กรุงเทพมหานคร",
   mapEmbedUrl:
@@ -21,42 +21,42 @@ const businessData = {
 const serviceItems = [
   {
     id: 1,
-    title: "Strategic Consulting",
+    title: "ที่ปรึกษาเชิงกลยุทธ์",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop",
     url: "https://example.com/strategic-consulting",
   },
   {
     id: 2,
-    title: "Financial Advisory",
+    title: "ที่ปรึกษาทางการเงิน",
     image:
       "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
     url: "https://example.com/financial-advisory",
   },
   {
     id: 3,
-    title: "Risk Management",
+    title: "การจัดการความเสี่ยง",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
     url: "https://example.com/risk-management",
   },
   {
     id: 4,
-    title: "Corporate Restructuring",
+    title: "ปรับโครงสร้างองค์กร",
     image:
       "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop",
     url: "https://example.com/restructuring",
   },
   {
     id: 5,
-    title: "Market Analysis",
+    title: "วิเคราะห์ตลาด",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
     url: "https://example.com/market-analysis",
   },
   {
     id: 6,
-    title: "Executive Training",
+    title: "อบรมผู้บริหาร",
     image:
       "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
     url: "https://example.com/executive-training",
@@ -327,10 +327,10 @@ export default function Theme3() {
         <section>
           <div className="text-center mb-12">
             <h2 className={`text-3xl font-bold ${getTextPrimaryClass()} mb-4`}>
-              Our Services
+              บริการของเรา
             </h2>
             <p className={`${getTextSecondaryClass()} text-lg`}>
-              Comprehensive business solutions tailored to your needs
+              โซลูชันธุรกิจที่ครอบคลุมและปรับแต่งตามความต้องการของคุณ
             </p>
           </div>
 
@@ -376,19 +376,18 @@ export default function Theme3() {
             radius="none">
             <CardBody className="p-12 text-center">
               <h2 className="text-3xl font-bold text-white mb-4">
-                Ready to Get Started?
+                พร้อมที่จะเริ่มต้นแล้วหรือยัง?
               </h2>
               <p
                 className={`${getTextLightClass()} text-lg mb-8 max-w-2xl mx-auto`}>
-                Contact us today to discuss how we can help your business
-                achieve its goals.
+                ติดต่อเราวันนี้เพื่อหารือเกี่ยวกับวิธีที่เราสามารถช่วยให้ธุรกิจของคุณบรรลุเป้าหมาย
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button
                   className="bg-white text-slate-800 hover:bg-gray-100 font-semibold px-8 py-3"
                   radius="none"
                   size="lg">
-                  Contact Us
+                  ติดต่อเรา
                 </Button>
                 <Button
                   variant="bordered"

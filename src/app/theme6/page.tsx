@@ -6,12 +6,12 @@ import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { formalThemeColors } from "../../configs/themes/theme6";
 
-// Mock data for the formal business
+// ข้อมูลจำลองสำหรับธุรกิจเป็นทางการ
 const businessData = {
-  name: "Sterling & Associates",
+  name: "สเตอร์ลิง แอนด์ แอสโซซิเอทส์",
   rating: 5,
   description:
-    "Distinguished legal and consulting services with over three decades of excellence. We provide comprehensive solutions for corporate law, mergers & acquisitions, and strategic business consulting.",
+    "บริการกฎหมายและที่ปรึกษาที่มีเกียรติด้วยความเป็นเลิศกว่าสามทศวรรษ เราให้บริการโซลูชันที่ครอบคลุมสำหรับกฎหมายองค์กร การควบรวมกิจการและการซื้อกิจการ และที่ปรึกษาธุรกิจเชิงกลยุทธ์",
   website: "https://sterlingassociates.com",
   address: "321 ถนนราชดำเนิน แขวงพระบรมมหาราชวัง เขตพระนคร กรุงเทพมหานคร",
   mapEmbedUrl:
@@ -21,42 +21,42 @@ const businessData = {
 const serviceItems = [
   {
     id: 1,
-    title: "Corporate Law",
+    title: "กฎหมายองค์กร",
     image:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop",
     url: "https://example.com/corporate-law",
   },
   {
     id: 2,
-    title: "Mergers & Acquisitions",
+    title: "การควบรวมและซื้อกิจการ",
     image:
       "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop",
     url: "https://example.com/mergers",
   },
   {
     id: 3,
-    title: "Strategic Consulting",
+    title: "ที่ปรึกษาเชิงกลยุทธ์",
     image:
       "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop",
     url: "https://example.com/consulting",
   },
   {
     id: 4,
-    title: "Compliance & Risk",
+    title: "การปฏิบัติตามกฎหมายและความเสี่ยง",
     image:
       "https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=300&fit=crop",
     url: "https://example.com/compliance",
   },
   {
     id: 5,
-    title: "Intellectual Property",
+    title: "ทรัพย์สินทางปัญญา",
     image:
       "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=300&fit=crop",
     url: "https://example.com/ip",
   },
   {
     id: 6,
-    title: "Executive Advisory",
+    title: "ที่ปรึกษาผู้บริหาร",
     image:
       "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&h=300&fit=crop",
     url: "https://example.com/advisory",
@@ -321,7 +321,7 @@ export default function Theme6() {
         <section>
           <div className="text-center mb-12">
             <h2 className={`text-3xl font-bold ${getTextPrimaryClass()} mb-4`}>
-              Our Location
+              ที่ตั้งของเรา
             </h2>
             <p className={`${getTextSecondaryClass()} text-lg`}>
               {businessData.address}
@@ -329,24 +329,17 @@ export default function Theme6() {
           </div>
 
           <Card className={`${getCardClass()} border shadow-lg`} radius="none">
-            <CardBody className="p-8">
-              <div
-                className={`w-full h-96 ${getBackgroundClass()} flex items-center justify-center border ${
-                  getCardClass().split(" ")[1]
-                }`}>
-                <div className={`text-center ${getTextSecondaryClass()}`}>
-                  <div className={`text-5xl mb-4 ${getTextPrimaryClass()}`}>
-                    🏢
-                  </div>
-                  <p
-                    className={`text-xl font-semibold ${getTextPrimaryClass()} mb-2`}>
-                    Executive Office Location
-                  </p>
-                  <p className="text-lg">{businessData.address}</p>
-                  <p className={`text-sm mt-3 ${getTextMutedClass()}`}>
-                    Premium downtown location with executive parking
-                  </p>
-                </div>
+            <CardBody className="p-0">
+              <div className="w-full h-96 overflow-hidden">
+                <iframe
+                  src={businessData.mapEmbedUrl}
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Business Location"></iframe>
               </div>
             </CardBody>
           </Card>
@@ -356,11 +349,10 @@ export default function Theme6() {
         <section>
           <div className="text-center mb-12">
             <h2 className={`text-3xl font-bold ${getTextPrimaryClass()} mb-4`}>
-              Professional Services
+              บริการมืออาชีพ
             </h2>
             <p className={`${getTextSecondaryClass()} text-lg`}>
-              Comprehensive legal and consulting solutions for distinguished
-              clients
+              โซลูชันกฎหมายและที่ปรึกษาที่ครอบคลุมสำหรับลูกค้าที่มีเกียรติ
             </p>
           </div>
 

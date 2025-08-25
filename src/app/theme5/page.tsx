@@ -6,12 +6,12 @@ import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { elegantGlassThemeColors } from "../../configs/themes/theme5";
 
-// Mock data for the elegant business
+// ข้อมูลจำลองสำหรับธุรกิจหรูหรา
 const businessData = {
-  name: "Lumière Boutique",
+  name: "ลูมิแอร์ บูติก",
   rating: 5,
   description:
-    "Where elegance meets sophistication. Experience luxury redefined through our curated collection of premium services and exquisite attention to detail.",
+    "ที่ซึ่งความหรูหราพบกับความซับซ้อน สัมผัสความหรูหราที่ถูกนิยามใหม่ผ่านคอลเลกชันบริการพรีเมียมที่คัดสรรมาและความใส่ใจในรายละเอียดอย่างประณีต",
   website: "https://lumiereboutique.com",
   address: "567 ถนนเพลินจิต แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร",
   mapEmbedUrl:
@@ -21,42 +21,42 @@ const businessData = {
 const serviceItems = [
   {
     id: 1,
-    title: "Personal Styling",
+    title: "สไตลิสต์ส่วนตัว",
     image:
       "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=300&fit=crop",
     url: "https://example.com/styling",
   },
   {
     id: 2,
-    title: "Luxury Spa",
+    title: "สปาหรูหรา",
     image:
       "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400&h=300&fit=crop",
     url: "https://example.com/spa",
   },
   {
     id: 3,
-    title: "Fine Jewelry",
+    title: "เครื่องประดับเลิศรส",
     image:
       "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=300&fit=crop",
     url: "https://example.com/jewelry",
   },
   {
     id: 4,
-    title: "Exclusive Events",
+    title: "งานอีเวนต์พิเศษ",
     image:
       "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=300&fit=crop",
     url: "https://example.com/events",
   },
   {
     id: 5,
-    title: "Art Curation",
+    title: "คิวเรเตอร์ศิลปะ",
     image:
       "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=300&fit=crop",
     url: "https://example.com/art",
   },
   {
     id: 6,
-    title: "Concierge Service",
+    title: "บริการคอนเซียร์จ",
     image:
       "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=300&fit=crop",
     url: "https://example.com/concierge",
@@ -310,7 +310,7 @@ export default function Theme5() {
             <div className="text-center mb-8">
               <h2
                 className={`text-3xl font-light ${getTextPrimaryClass()} mb-3`}>
-                Our Location
+                ที่ตั้งของเรา
               </h2>
               <p className={`${getTextSecondaryClass()} text-lg`}>
                 {businessData.address}
@@ -320,22 +320,17 @@ export default function Theme5() {
             <Card
               className={`${getGlassClass()} backdrop-blur-xl border shadow-2xl`}
               radius="lg">
-              <CardBody className="p-8">
-                <div
-                  className={`w-full h-80 ${getGlassClass()} backdrop-blur-sm rounded-2xl flex items-center justify-center border`}>
-                  <div className={`text-center ${getTextSecondaryClass()}`}>
-                    <div className={`text-5xl mb-4 ${getTextAccentClass()}`}>
-                      📍
-                    </div>
-                    <p
-                      className={`text-xl font-medium ${getTextPrimaryClass()} mb-2`}>
-                      Elegant Location
-                    </p>
-                    <p className="text-lg">{businessData.address}</p>
-                    <p className="text-sm mt-3 opacity-80">
-                      Where luxury meets convenience
-                    </p>
-                  </div>
+              <CardBody className="p-0">
+                <div className="w-full h-80 overflow-hidden rounded-2xl">
+                  <iframe
+                    src={businessData.mapEmbedUrl}
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Business Location"></iframe>
                 </div>
               </CardBody>
             </Card>
@@ -346,10 +341,10 @@ export default function Theme5() {
             <div className="text-center mb-12">
               <h2
                 className={`text-3xl font-light ${getTextPrimaryClass()} mb-4`}>
-                Exquisite Services
+                บริการเลิศรส
               </h2>
               <p className={`${getTextSecondaryClass()} text-lg`}>
-                Curated experiences for the discerning clientele
+                ประสบการณ์ที่คัดสรรมาสำหรับลูกค้าผู้เลือกสรร
               </p>
             </div>
 
