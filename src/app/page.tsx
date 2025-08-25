@@ -20,7 +20,7 @@ export default function Home() {
         </div>
 
         {/* Theme Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-12">
           {/* Theme 1 - Minimalist */}
           <Card className="hover:shadow-lg transition-shadow duration-300">
             <CardHeader className="pb-2">
@@ -112,6 +112,75 @@ export default function Home() {
                   className="w-full bg-slate-700 text-white hover:bg-slate-600"
                   size="lg">
                   View Professional Theme
+                </Button>
+              </Link>
+            </CardBody>
+          </Card>
+
+          {/* Theme 4 - Tropical */}
+          <Card className="hover:shadow-lg transition-shadow duration-300">
+            <CardHeader className="pb-2">
+              <div className="w-full">
+                <div className="h-32 bg-gradient-to-br from-cyan-400 via-blue-500 to-teal-600 rounded-lg mb-4 flex items-center justify-center">
+                  <div className="text-center">
+                    <div className="w-8 h-8 bg-white rounded-full mx-auto mb-2 flex items-center justify-center">
+                      <span className="text-cyan-600 text-lg">🏝️</span>
+                    </div>
+                    <div className="text-xs text-white font-medium">
+                      Tropical & Fun
+                    </div>
+                  </div>
+                </div>
+                <h3 className="text-xl font-semibold text-slate-800">
+                  Theme 4: Tropical
+                </h3>
+                <p className="text-sm text-slate-600 mt-2">
+                  Vibrant tropical design perfect for tours, activities, and
+                  beach businesses.
+                </p>
+              </div>
+            </CardHeader>
+            <CardBody className="pt-2">
+              <Link href="/theme4" className="w-full">
+                <Button
+                  className="w-full bg-gradient-to-r from-cyan-500 to-teal-600 text-white hover:from-cyan-600 hover:to-teal-700"
+                  size="lg">
+                  View Tropical Theme
+                </Button>
+              </Link>
+            </CardBody>
+          </Card>
+
+          {/* Theme 5 - Elegant Glass */}
+          <Card className="hover:shadow-lg transition-shadow duration-300">
+            <CardHeader className="pb-2">
+              <div className="w-full">
+                <div className="h-32 bg-gradient-to-br from-slate-800 via-slate-700 to-slate-600 rounded-lg mb-4 flex items-center justify-center relative overflow-hidden">
+                  <div className="absolute inset-0 bg-white/10 backdrop-blur-sm"></div>
+                  <div className="text-center relative z-10">
+                    <div className="w-8 h-8 bg-white/20 backdrop-blur-sm border border-white/30 rounded-lg mx-auto mb-2 flex items-center justify-center">
+                      <span className="text-white text-lg">✨</span>
+                    </div>
+                    <div className="text-xs text-white font-medium">
+                      Glass & Elegant
+                    </div>
+                  </div>
+                </div>
+                <h3 className="text-xl font-semibold text-slate-800">
+                  Theme 5: Elegant Glass
+                </h3>
+                <p className="text-sm text-slate-600 mt-2">
+                  Sophisticated glass design with blur effects and luxury
+                  aesthetics.
+                </p>
+              </div>
+            </CardHeader>
+            <CardBody className="pt-2">
+              <Link href="/theme5" className="w-full">
+                <Button
+                  className="w-full bg-gradient-to-r from-slate-700 to-slate-800 text-white hover:from-slate-600 hover:to-slate-700"
+                  size="lg">
+                  View Elegant Theme
                 </Button>
               </Link>
             </CardBody>

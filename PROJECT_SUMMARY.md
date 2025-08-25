@@ -30,15 +30,21 @@ src/
 │   │   └── page.tsx            # Minimalist theme page
 │   ├── theme2/
 │   │   └── page.tsx            # Colorful theme page
-│   └── theme3/
-│       └── page.tsx            # Professional theme page
+│   ├── theme3/
+│   │   └── page.tsx            # Professional theme page
+│   ├── theme4/
+│   │   └── page.tsx            # Tropical theme page
+│   └── theme5/
+│       └── page.tsx            # Elegant Glass theme page
 ├── components/
 │   └── ColorPicker.tsx         # Reusable floating color picker component
 ├── configs/
 │   └── themes/
 │       ├── theme1.ts           # Minimalist theme color configurations
 │       ├── theme2.ts           # Colorful theme color configurations
-│       └── theme3.ts           # Professional theme color configurations
+│       ├── theme3.ts           # Professional theme color configurations
+│       ├── theme4.ts           # Tropical theme color configurations
+│       └── theme5.ts           # Elegant Glass theme color configurations
 ├── lib/                        # Utility functions
 └── store/                      # State management
 ```
@@ -137,6 +143,63 @@ src/
 - 6-item services grid
 - Professional office space image
 
+### Theme 4: Tropical
+
+**Business Type:** Paradise Adventures
+**Target Audience:** Tour operators, activity providers, beach resorts, adventure companies
+
+**Design Philosophy:**
+
+- Vibrant, energetic tropical aesthetics
+- Gradient backgrounds with tropical colors
+- Fun, adventure-focused interactions
+- Beach and nature-inspired elements
+
+**Color Palette:**
+
+- **Ocean Paradise** (Default): Cyan/blue/teal tropical waters
+- **Sunset Beach**: Orange/pink/red warm sunset colors
+- **Jungle Adventure**: Green/emerald/teal nature tones
+- **Island Breeze**: Purple/blue/cyan mystical island vibes
+
+**Key Features:**
+
+- Rounded corners (`radius="xl"`) for friendly, approachable feel
+- Bold, energetic typography (`font-bold`)
+- Tropical gradients and vibrant colors
+- Adventure-themed icons and emojis
+- 6-item activity grid
+- Tropical paradise business image
+
+### Theme 5: Elegant Glass
+
+**Business Type:** Lumière Boutique
+**Target Audience:** Luxury brands, high-end services, boutiques, premium consultancies
+
+**Design Philosophy:**
+
+- Sophisticated glass morphism design
+- Blur effects and transparency layers
+- Luxury aesthetics with premium feel
+- Image backgrounds with elegant overlays
+
+**Color Palette:**
+
+- **Midnight Elegance** (Default): Deep slate with blue accents
+- **Rose Gold Luxury**: Warm rose/gold sophisticated tones
+- **Emerald Sophistication**: Rich emerald with luxury feel
+- **Amethyst Dreams**: Purple luxury with premium aesthetics
+
+**Key Features:**
+
+- Glass morphism with `backdrop-blur-xl` effects
+- Full-screen background images with overlays
+- Transparent cards with subtle borders
+- Light, elegant typography (`font-light`)
+- Luxury-focused content and imagery
+- 6-item premium services grid
+- Sophisticated boutique business image
+
 ## 📱 Responsive Design
 
 ### Mobile-First Approach
@@ -226,19 +289,20 @@ Theme 3: bg-slate-800 hover:bg-slate-700 + radius="none"
 
 ### Dynamic Color System
 
-- ✅ **4 color variations per theme** (12 total color schemes)
+- ✅ **4 color variations per theme** (20 total color schemes)
 - ✅ **Real-time color switching** with floating color picker
 - ✅ **Structured color configurations** in separate TypeScript files
 - ✅ **Reusable ColorPicker component** with positioning options
 - ✅ **Dynamic Tailwind class application** for all theme elements
-- ✅ **Gradient support** for colorful themes
+- ✅ **Gradient support** for colorful and tropical themes
+- ✅ **Glass morphism support** for elegant themes
 - ✅ **Professional color schemes** for corporate themes
 
 ## 🎨 Dynamic Color System
 
 ### Overview
 
-Each theme now supports **4 different color variations** that users can switch between in real-time using a floating color picker component. This allows users to see how different color schemes affect the overall design and feel of each theme.
+Each of the **5 themes** now supports **4 different color variations** that users can switch between in real-time using a floating color picker component. This allows users to see how different color schemes affect the overall design and feel of each theme, providing **20 total unique combinations**.
 
 ### Color Configuration Structure
 
@@ -262,6 +326,20 @@ Each theme now supports **4 different color variations** that users can switch b
 2. **Executive Blue** - Deep blue corporate palette
 3. **Modern Charcoal** - Gray and charcoal modern look
 4. **Elegant Purple** - Purple professional theme
+
+#### Theme 4 (Tropical) - Available Color Schemes:
+
+1. **Ocean Paradise** (Default) - Cyan/blue/teal tropical waters
+2. **Sunset Beach** - Orange/pink/red warm sunset colors
+3. **Jungle Adventure** - Green/emerald/teal nature tones
+4. **Island Breeze** - Purple/blue/cyan mystical island vibes
+
+#### Theme 5 (Elegant Glass) - Available Color Schemes:
+
+1. **Midnight Elegance** (Default) - Deep slate with blue accents
+2. **Rose Gold Luxury** - Warm rose/gold sophisticated tones
+3. **Emerald Sophistication** - Rich emerald with luxury feel
+4. **Amethyst Dreams** - Purple luxury with premium aesthetics
 
 ### ColorPicker Component Features
 
@@ -344,8 +422,21 @@ Each theme includes:
 - Menu/services showcase (4-6 items)
 - External website links
 
+## 🎯 Theme Summary
+
+**5 Complete Themes Available:**
+
+1. **Theme 1: Minimalist** - Clean, sophisticated design for modern businesses
+2. **Theme 2: Colorful** - Vibrant, playful design for creative businesses
+3. **Theme 3: Professional** - Corporate, trustworthy design for professional services
+4. **Theme 4: Tropical** - Energetic, adventure-focused design for tours and activities
+5. **Theme 5: Elegant Glass** - Luxury, sophisticated design with glass morphism effects
+
+**Total Color Variations:** 20 unique color schemes (4 per theme)
+**Business Types Covered:** Cafes, Creative Studios, Corporate Services, Adventure Tours, Luxury Boutiques
+
 ---
 
-**Last Updated:** December 2024  
-**Version:** 1.0.0  
+**Last Updated:** December 2024
+**Version:** 2.0.0
 **Status:** Production Ready ✅
