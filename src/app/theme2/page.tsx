@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Button, Card, CardBody, CardHeader } from "@heroui/react";
+import { Button, Card, CardBody } from "@heroui/react";
 import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { thaiLuxuryThemeColors } from "../../configs/themes/theme2";
@@ -198,19 +198,6 @@ export default function Theme2() {
         return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
       default:
         return "bg-transparent text-yellow-400 hover:bg-yellow-400/10 border-yellow-400";
-    }
-  };
-
-  const getCardClass = () => {
-    switch (selectedColorIndex) {
-      case 0:
-        return "bg-black/80 border-2 border-yellow-400";
-      case 1:
-        return "bg-emerald-900/80 border-2 border-yellow-400";
-      case 2:
-        return "bg-purple-900/80 border-2 border-yellow-400";
-      default:
-        return "bg-black/80 border-2 border-yellow-400";
     }
   };
 

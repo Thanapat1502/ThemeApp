@@ -123,21 +123,6 @@ export default function Theme6() {
     }
   };
 
-  const getSecondaryClass = () => {
-    switch (selectedColorIndex) {
-      case 0:
-        return "bg-gray-800";
-      case 1:
-        return "bg-slate-700";
-      case 2:
-        return "bg-stone-700";
-      case 3:
-        return "bg-red-800";
-      default:
-        return "bg-gray-800";
-    }
-  };
-
   const getTextPrimaryClass = () => {
     switch (selectedColorIndex) {
       case 0:

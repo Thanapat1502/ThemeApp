@@ -289,7 +289,7 @@ export default function Home() {
                   วิธีดูธีมต่างๆ
                 </h3>
                 <p className="text-slate-600 leading-relaxed">
-                  คลิกที่ปุ่ม "ดูธีม..." ในการ์ดธีมที่ต้องการ
+                  คลิกที่ปุ่ม &ldquo;ดูธีม...&rdquo; ในการ์ดธีมที่ต้องการ
                   เพื่อเข้าสู่หน้าตัวอย่างของธีมนั้นๆ
                   แต่ละธีมจะแสดงตัวอย่างธุรกิจที่แตกต่างกันพร้อมสีสันและการออกแบบที่เป็นเอกลักษณ์
                 </p>
@@ -331,7 +331,10 @@ export default function Home() {
                     สำหรับ Google Chrome:
                   </h4>
                   <ol className="list-decimal list-inside text-slate-600 space-y-1 ml-2">
-                    <li>กดปุ่ม F12 หรือคลิกขวาแล้วเลือก "ตรวจสอบ" (Inspect)</li>
+                    <li>
+                      กดปุ่ม F12 หรือคลิกขวาแล้วเลือก &ldquo;ตรวจสอบ&rdquo;
+                      (Inspect)
+                    </li>
                     <li>
                       คลิกไอคอนมือถือ 📱 ที่แถบเครื่องมือ หรือกด Ctrl+Shift+M
                     </li>
@@ -345,8 +348,11 @@ export default function Home() {
                     สำหรับ Microsoft Edge:
                   </h4>
                   <ol className="list-decimal list-inside text-slate-600 space-y-1 ml-2">
-                    <li>กดปุ่ม F12 หรือคลิกขวาแล้วเลือก "ตรวจสอบ" (Inspect)</li>
-                    <li>คลิกไอคอน "Toggle device emulation" 📱</li>
+                    <li>
+                      กดปุ่ม F12 หรือคลิกขวาแล้วเลือก &ldquo;ตรวจสอบ&rdquo;
+                      (Inspect)
+                    </li>
+                    <li>คลิกไอคอน &ldquo;Toggle device emulation&rdquo; 📱</li>
                     <li>เลือกอุปกรณ์มือถือที่ต้องการจากรายการ</li>
                     <li>หน้าเว็บจะปรับให้เหมาะกับหน้าจอมือถือ</li>
                   </ol>

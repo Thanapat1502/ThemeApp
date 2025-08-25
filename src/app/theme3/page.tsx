@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Button, Card, CardBody, CardHeader } from "@heroui/react";
+import { Button, Card, CardBody } from "@heroui/react";
 import Link from "next/link";
 import ColorPicker from "../../components/ColorPicker";
 import { professionalThemeColors } from "../../configs/themes/theme3";

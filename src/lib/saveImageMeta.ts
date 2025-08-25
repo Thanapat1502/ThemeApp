@@ -2,7 +2,9 @@
 import { uploadImage } from "./uploadImage";
 import { createRow } from "./generalCRUD";
 
-interface Record {}
+interface Record {
+  [key: string]: unknown;
+}
 
 export const saveImageMeta = async ({
   file,

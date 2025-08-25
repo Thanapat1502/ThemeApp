@@ -1,7 +1,7 @@
 // lib/api.ts
 import { supabase } from "./supabase";
 
-export const createRow = async (table: string, data: string) => {
+export const createRow = async (table: string, data: any) => {
   const { data: result, error } = await supabase
     .from(table)
     .insert(data)
@@ -10,7 +10,7 @@ export const createRow = async (table: string, data: string) => {
   return result;
 };
 
-export const updateRow = async (table: string, id: string, data: string) => {
+export const updateRow = async (table: string, id: string, data: any) => {
   const { data: result, error } = await supabase
     .from(table)
     .update(data)

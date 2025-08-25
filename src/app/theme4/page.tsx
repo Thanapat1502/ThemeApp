@@ -413,7 +413,7 @@ export default function Theme4() {
                 Ready for Paradise? 🌴
               </h2>
               <p className="text-white text-xl mb-8 max-w-2xl mx-auto drop-shadow">
-                Don't just dream about paradise – experience it! Book your
+                Don&apos;t just dream about paradise – experience it! Book your
                 tropical adventure today and create memories that will last a
                 lifetime.
               </p>

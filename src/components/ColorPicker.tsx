@@ -5,11 +5,11 @@ import { Card, CardBody } from "@heroui/react";
 
 interface ColorOption {
   name: string;
-  [key: string]: any;
+  [key: string]: unknown;
 }
 
 interface ColorPickerProps {
-  colors: ColorOption[];
+  colors: ColorOption[] | any[];
   selectedIndex: number;
   onColorChange: (index: number) => void;
   position?: "bottom-right" | "bottom-left" | "top-right" | "top-left";
@@ -37,59 +37,63 @@ export default function ColorPicker({
     "top-left": "top-16 left-0",
   };
 
-  const getColorPreview = (colorConfig: ColorOption) => {
+  const getColorPreview = (colorConfig: any) => {
     // Generate a preview based on the color configuration
     if (colorConfig.primaryGradient) {
       // Colorful theme
-      return `bg-gradient-to-r ${colorConfig.primaryGradient}`;
+      return `bg-gradient-to-r ${colorConfig.primaryGradient as string}`;
     } else if (colorConfig.accent) {
       // Minimalist, Professional, or Formal theme
-      if (colorConfig.accent.includes("-")) {
+      const accent = colorConfig.accent as string;
+      if (accent.includes("-")) {
         // Theme 6 format: "yellow-500"
-        return `bg-${colorConfig.accent}`;
+        return `bg-${accent}`;
       } else {
         // Other themes format: "teal"
-        return `bg-${colorConfig.accent}`;
+        return `bg-${accent}`;
       }
     } else if (colorConfig.primary) {
       // Fallback to primary color
-      if (colorConfig.primary.startsWith("bg-")) {
+      const primary = colorConfig.primary as string;
+      if (primary.startsWith("bg-")) {
         // Theme 6 format: "bg-black"
-        return colorConfig.primary;
+        return primary;
       } else {
         // Other format
-        return `bg-${colorConfig.primary}`;
+        return `bg-${primary}`;
       }
     }
     return "bg-gray-500";
   };
 
-  const getButtonPreview = (colorConfig: ColorOption) => {
+  const getButtonPreview = (colorConfig: any) => {
     // Simplified preview for the floating button - use solid colors for better visibility
     if (colorConfig.accent) {
       // Use accent color for better visibility
-      if (colorConfig.accent.includes("-")) {
+      const accent = colorConfig.accent as string;
+      if (accent.includes("-")) {
         // Theme 6 format: "yellow-500"
-        return `bg-${colorConfig.accent}`;
+        return `bg-${accent}`;
       } else {
         // Other themes format: "teal"
-        return `bg-${colorConfig.accent}`;
+        return `bg-${accent}`;
       }
     } else if (colorConfig.primaryGradient) {
       // For gradients, extract a solid color or use a representative color
-      if (colorConfig.primaryGradient.includes("pink")) return "bg-pink-500";
-      if (colorConfig.primaryGradient.includes("blue")) return "bg-blue-500";
-      if (colorConfig.primaryGradient.includes("green")) return "bg-green-500";
-      if (colorConfig.primaryGradient.includes("orange"))
-        return "bg-orange-500";
+      const gradient = colorConfig.primaryGradient as string;
+      if (gradient.includes("pink")) return "bg-pink-500";
+      if (gradient.includes("blue")) return "bg-blue-500";
+      if (gradient.includes("green")) return "bg-green-500";
+      if (gradient.includes("orange")) return "bg-orange-500";
       return "bg-purple-500"; // Default for gradients
     } else if (colorConfig.primary) {
-      if (colorConfig.primary.startsWith("bg-")) {
+      const primary = colorConfig.primary as string;
+      if (primary.startsWith("bg-")) {
         // Theme 6 format: "bg-black"
-        return colorConfig.primary;
+        return primary;
       } else {
         // Other format
-        return `bg-${colorConfig.primary}`;
+        return `bg-${primary}`;
       }
     }
     return "bg-gray-500";
