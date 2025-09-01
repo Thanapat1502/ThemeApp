@@ -54,7 +54,7 @@ export default function Home() {
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 1: มินิมอล
+                    ธีม 1: Minimal
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
                     การออกแบบสีขาวและดำที่สะอาดตาพร้อมสีเขียวอมฟ้า
@@ -67,7 +67,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-slate-800 text-white hover:bg-slate-700"
                     size="lg">
-                    ดูธีมมินิมอล
+                    ดูธีม Minimal
                   </Button>
                 </Link>
               </CardBody>
@@ -83,16 +83,16 @@ export default function Home() {
                         <span className="text-black text-lg">🌸</span>
                       </div>
                       <div className="text-xs text-yellow-400 font-medium">
-                        ไทย & หรูหรา
+                        Thai & Luxury
                       </div>
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 2: ไทยหรูหรา
+                    ธีม 2: Thai Luxury
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
                     การออกแบบวัฒนธรรมไทยที่เข้มข้นพร้อมสีทองเป็นจุดเด่น
-                    เหมาะสำหรับร้านอาหารหรูหราและประสบการณ์ทางวัฒนธรรม
+                    เหมาะสำหรับร้านอาหารหรูและประสบการณ์ทางวัฒนธรรม
                   </p>
                 </div>
               </CardHeader>
@@ -101,7 +101,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-gradient-to-r from-yellow-500 to-amber-600 text-black hover:from-yellow-400 hover:to-amber-500"
                     size="lg">
-                    ดูธีมไทยหรูหรา
+                    ดูธีม Thai Luxury
                   </Button>
                 </Link>
               </CardBody>
@@ -120,7 +120,7 @@ export default function Home() {
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 3: มืออาชีพ
+                    ธีม 3: Professional
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
                     การออกแบบองค์กรสีน้ำเงินเข้มและเทา
@@ -133,7 +133,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-slate-700 text-white hover:bg-slate-600"
                     size="lg">
-                    ดูธีมมืออาชีพ
+                    ดูธีม Professional
                   </Button>
                 </Link>
               </CardBody>
@@ -149,12 +149,12 @@ export default function Home() {
                         <span className="text-cyan-600 text-lg">🏝️</span>
                       </div>
                       <div className="text-xs text-white font-medium">
-                        เขตร้อน & สนุก
+                        ท่องเที่ยว & กิจกรรม
                       </div>
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 4: เขตร้อน
+                    ธีม 4: Colorful
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
                     การออกแบบเขตร้อนที่มีชีวิตชีวา เหมาะสำหรับทัวร์ กิจกรรม
@@ -167,7 +167,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-gradient-to-r from-cyan-500 to-teal-600 text-white hover:from-cyan-600 hover:to-teal-700"
                     size="lg">
-                    ดูธีมเขตร้อน
+                    ดูธีม Colorful
                   </Button>
                 </Link>
               </CardBody>
@@ -184,15 +184,15 @@ export default function Home() {
                         <span className="text-white text-lg">✨</span>
                       </div>
                       <div className="text-xs text-white font-medium">
-                        แก้ว & หรูหรา
+                        โปร่งใส & หรูหรา
                       </div>
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 5: แก้วหรูหรา
+                    ธีม 5: Glassy
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
-                    การออกแบบแก้วที่ซับซ้อนพร้อมเอฟเฟกต์เบลอและความสวยงามหรูหรา
+                    การออกแบบโปร่งใส่ที่ซับซ้อนพร้อมเอฟเฟกต์เบลอเพื่อความสวยงาม+หรูหรามีระดับ
                   </p>
                 </div>
               </CardHeader>
@@ -201,7 +201,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-gradient-to-r from-slate-700 to-slate-800 text-white hover:from-slate-600 hover:to-slate-700"
                     size="lg">
-                    ดูธีมหรูหรา
+                    ดูธีม Glassy
                   </Button>
                 </Link>
               </CardBody>
@@ -217,16 +217,16 @@ export default function Home() {
                         <span className="text-black text-lg font-bold">⚖️</span>
                       </div>
                       <div className="text-xs text-white font-medium">
-                        เป็นทางการ & มีเกียรติ
+                        เป็นทางการ
                       </div>
                     </div>
                   </div>
                   <h3 className="text-xl font-semibold text-slate-800">
-                    ธีม 6: เป็นทางการ
+                    ธีม 6: Formal
                   </h3>
                   <p className="text-sm text-slate-600 mt-2">
-                    การออกแบบเป็นทางการที่มีเกียรติ เหมาะสำหรับบริษัทกฎหมาย
-                    ที่ปรึกษา และบริการผู้บริหาร
+                    การออกแบบเป็นทางการ ลด gap
+                    ระหว่างเมนูเพื่อเอฟเฟคการ์ดเชื่อมต่อกัน
                   </p>
                 </div>
               </CardHeader>
@@ -235,7 +235,7 @@ export default function Home() {
                   <Button
                     className="w-full bg-black text-white hover:bg-gray-800"
                     size="lg">
-                    ดูธีมเป็นทางการ
+                    ดูธีม Formal
                   </Button>
                 </Link>
               </CardBody>
@@ -243,7 +243,7 @@ export default function Home() {
           </div>
 
           {/* Features Section */}
-          <Card className="mb-8">
+          <Card className="mb-8 bg-white">
             <CardHeader>
               <h2 className="text-2xl font-semibold text-slate-800">
                 What Each Theme Includes
