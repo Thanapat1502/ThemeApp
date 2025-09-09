@@ -31,8 +31,8 @@ A modern Thai-focused theme showcase built with Next.js 15, TypeScript, Tailwind
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd nextjs-heroui-project
+git clone https://github.com/Thanapat1502/ThemeApp.git
+
 ```
 
 2. Install dependencies:
