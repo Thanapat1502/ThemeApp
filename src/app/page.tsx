@@ -7,19 +7,19 @@ import { useEffect, useState } from "react";
 import { exterminate } from "../lib/timeout";
 
 export default function Home() {
-  const [exterminated, setExterminated] = useState(exterminate());
+  const [exterminated, setExterminated] = useState(false);
 
-  useEffect(() => {
-    if (exterminated) return; // Already exterminated, no need to set timer
+  // useEffect(() => {
+  //   if (exterminated) return;
 
-    const timer = setInterval(() => {
-      if (exterminate()) {
-        setExterminated(true);
-      }
-    }, 60000); // 1 minute
+  //   const timer = setInterval(() => {
+  //     if (exterminate()) {
+  //       setExterminated(true);
+  //     }
+  //   }, 60000); // 1 minute
 
-    return () => clearInterval(timer);
-  }, [exterminated]);
+  //   return () => clearInterval(timer);
+  // }, [exterminated]);
 
   if (exterminated) {
     return <MinimalMaintenancePage />;
