@@ -97,7 +97,7 @@ All HeroUI components are available. Check the [HeroUI documentation](https://he
 
 ## 📖 Usage Manual / คู่มือการใช้งาน
 
-### 🌐 Viewing Different Themes / ดูธีมต่างๆ
+### ☀️ Viewing Different Themes / ดูธีมต่างๆ
 
 1. Click any theme card on the home page / คลิกการ์ดธีมใดๆ ในหน้าแรก
 2. Each theme shows a different business type / แต่ละธีมแสดงประเภทธุรกิจที่แตกต่างกัน
@@ -132,6 +132,9 @@ All HeroUI components are available. Check the [HeroUI documentation](https://he
 - [Next.js Documentation](https://nextjs.org/docs)
 - [HeroUI Documentation](https://heroui.com/docs)
 - [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+
+## 🌐 Live Website
+See live website for yourself 👉 [ThemeApp](https://theme-app-beige.vercel.app/)
 
 ## 📄 License
 
